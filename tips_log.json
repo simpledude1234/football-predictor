@@ -663740,9 +663740,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Juventus to win (67%)",
+"pick": "Juventus to win (68%)",
 "side": "H",
-"chance": 67,
+"chance": 68,
 "line": null,
 "star": false,
 "book_price": [
@@ -663793,7 +663793,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 82,
+"chance": 83,
 "normal": 62,
 "star": true,
 "estimate": false,
@@ -663826,7 +663826,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 79,
+"chance": 80,
 "normal": 69,
 "star": false,
 "estimate": false
@@ -664000,8 +664000,8 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 68,
-"min_odds": 1.5,
+"chance": 69,
+"min_odds": 1.45,
 "value": true,
 "star": false,
 "best": "value"
@@ -664025,7 +664025,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 60,
+"chance": 59,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -664120,6 +664120,20 @@
 "star": false
 },
 {
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Gustavo Varela (Monza): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Gustavo Varela",
+"team": "away",
+"stat": "fwon",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -664148,20 +664162,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Gustavo Varela (Monza): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Gustavo Varela",
-"team": "away",
-"stat": "fwon",
-"chance": 60,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -664176,15 +664176,15 @@
 "star": false
 },
 {
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Ricardo Mangas (Monza): 1+ foul",
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Ricardo Mangas (Monza): 1+ foul won",
 "side": "over",
 "line": 1,
 "player": "Ricardo Mangas",
 "team": "away",
-"stat": "fouls",
+"stat": "fwon",
 "chance": 58,
 "confirmed": false,
 "star": false
@@ -664193,10 +664193,22 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Monza fouls: Under 12.5 + Monza corners: Under 5.5 + Total bookings: Under 4.5 + Total offsides: Under 4.5",
+"pick": "Total bookings: Under 4.5 + Monza fouls: Under 12.5 + Monza corners: Under 5.5 + Total offsides: Under 4.5",
 "side": null,
 "line": null,
 "legs": [
+{
+"key": "total_cards",
+"label": "Total bookings",
+"pick": "Under 4.5",
+"side": "under",
+"line": 4.5,
+"chance": 80,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
+},
 {
 "key": "away_fouls",
 "label": "Monza fouls",
@@ -664222,18 +664234,6 @@
 "value": null
 },
 {
-"key": "total_cards",
-"label": "Total bookings",
-"pick": "Under 4.5",
-"side": "under",
-"line": 4.5,
-"chance": 79,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
-},
-{
 "key": "total_offsides",
 "label": "Total offsides",
 "pick": "Under 4.5",
@@ -664246,14 +664246,14 @@
 "value": null
 }
 ],
-"chance": 38,
+"chance": 39,
 "star": false
 }
 ],
 "pre": {
 "goals_exp": [
-2.1,
-0.8
+2.12,
+0.77
 ],
 "markets": [
 {
@@ -664264,61 +664264,61 @@
 },
 {
 "key": "total_sot",
-"expected": 9.32,
+"expected": 9.31,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 6.27,
+"expected": 6.31,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 2.87,
+"expected": 2.81,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 1.31,
+"expected": 1.3,
 "phi": 0.9,
 "estimate": false
 },
 {
 "key": "away_cards",
-"expected": 1.95,
+"expected": 1.94,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 3.18,
+"expected": 3.14,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 10.67,
+"expected": 10.65,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 10.09,
+"expected": 10.06,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 5.81,
+"expected": 5.75,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.9,
+"expected": 7.94,
 "phi": 1.1,
 "estimate": true
 },
@@ -664384,64 +664384,64 @@
 },
 {
 "key": "free_kicks",
-"expected": 23.82,
+"expected": 23.77,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Andrea Cambiaso": 0.1879,
-"Bremer": 0.123,
-"Douglas Luiz": 0.1906,
-"Edon Zhegrova": 0.1952,
-"Federico Gatti": 0.1947,
-"Filippo Pagnucco": 0.1735,
-"Francisco Conceição": 0.152,
-"Guglielmo Vicario": 0.0918,
-"Jeff Ekhator": 0.2021,
-"Jhon Lucumí": 0.2698,
-"Juan Cabal": 0.2351,
-"Jérémie Boga": 0.1288,
-"Kerim Alajbegovic": 0.1387,
-"Lloyd Kelly": 0.1614,
-"Neto": 0.1594,
-"Nick Woltemade": 0.1076,
-"Nico González": 0.1213,
-"Pape Matar Sarr": 0.1115,
-"Pierre Kalulu": 0.0936,
-"Randal Kolo Muani": 0.1553,
-"Stefano Turco": 0.1735,
-"Teun Koopmeiners": 0.1042,
-"Weston McKennie": 0.1334,
-"Zeki Çelik": 0.1361,
-"": 0.1768
+"Andrea Cambiaso": 0.1864,
+"Bremer": 0.1221,
+"Douglas Luiz": 0.1892,
+"Edon Zhegrova": 0.1937,
+"Federico Gatti": 0.1933,
+"Filippo Pagnucco": 0.1721,
+"Francisco Conceição": 0.1508,
+"Guglielmo Vicario": 0.0911,
+"Jeff Ekhator": 0.2006,
+"Jhon Lucumí": 0.2678,
+"Juan Cabal": 0.2333,
+"Jérémie Boga": 0.1278,
+"Kerim Alajbegovic": 0.1377,
+"Lloyd Kelly": 0.1602,
+"Neto": 0.1582,
+"Nick Woltemade": 0.1068,
+"Nico González": 0.1204,
+"Pape Matar Sarr": 0.1107,
+"Pierre Kalulu": 0.0928,
+"Randal Kolo Muani": 0.1542,
+"Stefano Turco": 0.1721,
+"Teun Koopmeiners": 0.1034,
+"Weston McKennie": 0.1323,
+"Zeki Çelik": 0.1351,
+"": 0.1754
 },
 "away": {
-"Adam Bakoune": 0.1569,
-"Andrea Carboni": 0.249,
-"Andrea Colpani": 0.2095,
-"Cyril Ngonge": 0.1673,
-"Dany Mota": 0.1349,
-"Demba Thiam": 0.1446,
-"Ebenezer Akinsanmiro": 0.1302,
-"Eddy Kouadio": 0.282,
-"Exequiel Zeballos": 0.1619,
-"Gustavo Varela": 0.1511,
-"Idrissa Touré": 0.2302,
-"Jan Ziólkowski": 0.1756,
-"Jay Robinson": 0.1213,
-"Leonardo Colombo": 0.2998,
-"Lorenzo Lucchesi": 0.2886,
-"Manga Foe Ondoa": 0.1821,
-"Mathis Mout": 0.1524,
-"Matteo Pessina": 0.1649,
-"Noel Törnqvist": 0.1389,
-"Patrick Cutrone": 0.1569,
-"Ricardo Mangas": 0.1463,
-"Saba Goglichidze": 0.1824,
-"Samuele Birindelli": 0.1911,
-"": 0.1919
+"Adam Bakoune": 0.156,
+"Andrea Carboni": 0.2477,
+"Andrea Colpani": 0.2084,
+"Cyril Ngonge": 0.1664,
+"Dany Mota": 0.1343,
+"Demba Thiam": 0.1439,
+"Ebenezer Akinsanmiro": 0.1295,
+"Eddy Kouadio": 0.2806,
+"Exequiel Zeballos": 0.1611,
+"Gustavo Varela": 0.1503,
+"Idrissa Touré": 0.229,
+"Jan Ziólkowski": 0.1747,
+"Jay Robinson": 0.1206,
+"Leonardo Colombo": 0.2982,
+"Lorenzo Lucchesi": 0.2872,
+"Manga Foe Ondoa": 0.1811,
+"Mathis Mout": 0.1517,
+"Matteo Pessina": 0.1641,
+"Noel Törnqvist": 0.1382,
+"Patrick Cutrone": 0.156,
+"Ricardo Mangas": 0.1456,
+"Saba Goglichidze": 0.1815,
+"Samuele Birindelli": 0.1902,
+"": 0.1909
 }
 },
 "fh": {
