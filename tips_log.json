@@ -666739,13 +666739,23 @@
 "espn_id": "401875016",
 "tips": [
 {
+"key": "btts",
+"market": "Both teams to score",
+"label": "Both teams to score",
+"pick": "Yes",
+"side": "yes",
+"chance": 72,
+"line": null,
+"star": false
+},
+{
 "key": "total_shots",
 "market": "Total shots",
 "label": "Total shots",
 "pick": "Over 29.5",
 "side": "over",
 "line": 29.5,
-"chance": 74,
+"chance": 75,
 "normal": 28,
 "star": true,
 "estimate": false
@@ -666757,7 +666767,7 @@
 "pick": "Over 8.5",
 "side": "over",
 "line": 8.5,
-"chance": 80,
+"chance": 81,
 "normal": 50,
 "star": true,
 "estimate": false
@@ -666781,7 +666791,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 80,
+"chance": 82,
 "normal": 53,
 "star": true,
 "estimate": false
@@ -666813,7 +666823,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 73,
+"chance": 72,
 "normal": 47,
 "star": true,
 "estimate": false
@@ -666837,7 +666847,7 @@
 "pick": "Under 12.5",
 "side": "under",
 "line": 12.5,
-"chance": 73,
+"chance": 74,
 "normal": 59,
 "star": true,
 "estimate": false
@@ -666866,11 +666876,13 @@
 "key": "total_goals",
 "market": "Total goals",
 "label": "Total goals",
-"pick": "No tip",
-"side": null,
-"line": null,
-"skip": true,
-"star": false
+"pick": "Over 2.5",
+"side": "over",
+"line": 2.5,
+"chance": 73,
+"normal": 52,
+"star": true,
+"estimate": false
 },
 {
 "key": "total_offsides",
@@ -666991,7 +667003,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 70,
+"chance": 69,
 "min_odds": 1.45,
 "value": true,
 "star": false
@@ -667039,7 +667051,7 @@
 "pick": "Over 28.5",
 "side": "over",
 "line": 28.5,
-"chance": 62,
+"chance": 61,
 "min_odds": 1.65,
 "value": true,
 "star": false
@@ -667053,7 +667065,7 @@
 "line": null,
 "player": "Ilario Monterisi",
 "team": "home",
-"chance": 26,
+"chance": 25,
 "confirmed": false,
 "star": false
 },
@@ -667171,20 +667183,32 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Total shots on target: Over 8.5 + Total offsides: Over 2.5 + Frosinone fouls: Over 12.5 + Lazio corners: Over 2.5",
+"pick": "Frosinone shots on target: Over 3.5 + Gustav Isaksen (Lazio): 1+ foul won + Total offsides: Over 2.5 + Frosinone fouls: Over 12.5",
 "side": null,
 "line": null,
 "legs": [
 {
-"key": "total_sot",
-"label": "Total shots on target",
-"pick": "Over 8.5",
+"key": "home_sot",
+"label": "Frosinone shots on target",
+"pick": "Over 3.5",
 "side": "over",
-"line": 8.5,
+"line": 3.5,
 "chance": 80,
 "player": null,
 "team": null,
 "stat": null,
+"value": null
+},
+{
+"key": "pl_fwon",
+"label": "Player fouls won",
+"pick": "Gustav Isaksen (Lazio): 1+ foul won",
+"side": "over",
+"line": 1,
+"chance": 80,
+"player": "Gustav Isaksen",
+"team": "away",
+"stat": "fwon",
 "value": null
 },
 {
@@ -667210,39 +667234,27 @@
 "team": null,
 "stat": null,
 "value": null
-},
-{
-"key": "away_corners",
-"label": "Lazio corners",
-"pick": "Over 2.5",
-"side": "over",
-"line": 2.5,
-"chance": 78,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
 }
 ],
-"chance": 46,
+"chance": 44,
 "star": false
 }
 ],
 "pre": {
 "goals_exp": [
-1.7,
-1.99
+1.71,
+2.07
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 33.32,
+"expected": 33.48,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 11.34,
+"expected": 11.5,
 "phi": 1.0,
 "estimate": false
 },
@@ -667254,55 +667266,55 @@
 },
 {
 "key": "away_sot",
-"expected": 5.69,
+"expected": 5.87,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 2.31,
+"expected": 2.3,
 "phi": 0.9,
 "estimate": false
 },
 {
 "key": "away_cards",
-"expected": 2.25,
+"expected": 2.22,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 4.9,
+"expected": 4.87,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 15.39,
+"expected": 15.37,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 10.75,
+"expected": 10.66,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 8.18,
+"expected": 8.35,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.92,
+"expected": 7.93,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 3.69,
+"expected": 3.79,
 "phi": 1.0,
 "estimate": false
 },
@@ -667362,62 +667374,62 @@
 },
 {
 "key": "free_kicks",
-"expected": 30.61,
+"expected": 30.5,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Aleksa Terzic": 0.2083,
-"Alessio Zerbin": 0.1385,
-"Anouar El Azzouzi": 0.1728,
-"Anthony Oyono": 0.2189,
-"Antonio Raimondo": 0.2401,
-"Daniel Birligea": 0.1563,
-"Enzo Tchato": 0.1592,
-"Farès Ghedjemis": 0.1092,
-"Florian Grillitsch": 0.1759,
-"Gabriele Bracaglia": 0.3495,
-"Gabriele Calvani": 0.1838,
-"Giacomo Calo": 0.1351,
-"Giorgi Kvernadze": 0.182,
-"Giorgio Cittadini": 0.2459,
-"Ilario Monterisi": 0.3156,
-"Lorenzo Palmisani": 0.1006,
-"Luis Hasa": 0.1639,
-"Matteo Cichella": 0.1388,
-"Omar Fayed": 0.2348,
-"Patrizio Masini": 0.2264,
-"Romano Schmid": 0.1707,
-"Seydou Fini": 0.143,
-"Tomas Bobcek": 0.1496,
-"Wisdom Amey": 0.1668,
-"": 0.1826
+"Aleksa Terzic": 0.2074,
+"Alessio Zerbin": 0.1379,
+"Anouar El Azzouzi": 0.172,
+"Anthony Oyono": 0.218,
+"Antonio Raimondo": 0.239,
+"Daniel Birligea": 0.1556,
+"Enzo Tchato": 0.1585,
+"Farès Ghedjemis": 0.1088,
+"Florian Grillitsch": 0.1752,
+"Gabriele Bracaglia": 0.348,
+"Gabriele Calvani": 0.183,
+"Giacomo Calo": 0.1345,
+"Giorgi Kvernadze": 0.1812,
+"Giorgio Cittadini": 0.2448,
+"Ilario Monterisi": 0.3143,
+"Lorenzo Palmisani": 0.1001,
+"Luis Hasa": 0.1632,
+"Matteo Cichella": 0.1382,
+"Omar Fayed": 0.2338,
+"Patrizio Masini": 0.2254,
+"Romano Schmid": 0.1699,
+"Seydou Fini": 0.1423,
+"Tomas Bobcek": 0.149,
+"Wisdom Amey": 0.166,
+"": 0.1819
 },
 "away": {
-"Albert Gudmundsson": 0.2129,
-"Alfonso Pedraza": 0.2929,
-"Andrea Pinamonti": 0.2401,
-"Christos Mandas": 0.1306,
-"Danilho Doekhi": 0.2287,
-"Davide Frattesi": 0.1332,
-"Diogo Leite": 0.3197,
-"Fisayo Dele-Bashiru": 0.2473,
-"Gustav Isaksen": 0.1905,
-"Josip Sutalo": 0.1694,
-"Kenneth Taylor": 0.2363,
-"Luca Pellegrini": 0.3982,
-"Manuel Lazzari": 0.2025,
-"Matteo Cancellieri": 0.2371,
-"Mattia Zaccagni": 0.2876,
-"Nicolò Rovella": 0.2712,
-"Nuno Tavares": 0.1466,
-"Oliver Provstgaard": 0.3409,
-"Reda Belahyane": 0.1847,
-"Romano Floriani": 0.1789,
-"Tijjani Noslin": 0.1403,
-"": 0.2372
+"Albert Gudmundsson": 0.21,
+"Alfonso Pedraza": 0.289,
+"Andrea Pinamonti": 0.2369,
+"Christos Mandas": 0.1289,
+"Danilho Doekhi": 0.2256,
+"Davide Frattesi": 0.1314,
+"Diogo Leite": 0.3155,
+"Fisayo Dele-Bashiru": 0.244,
+"Gustav Isaksen": 0.1879,
+"Josip Sutalo": 0.1672,
+"Kenneth Taylor": 0.2331,
+"Luca Pellegrini": 0.3929,
+"Manuel Lazzari": 0.1998,
+"Matteo Cancellieri": 0.234,
+"Mattia Zaccagni": 0.2838,
+"Nicolò Rovella": 0.2676,
+"Nuno Tavares": 0.1447,
+"Oliver Provstgaard": 0.3364,
+"Reda Belahyane": 0.1822,
+"Romano Floriani": 0.1766,
+"Tijjani Noslin": 0.1384,
+"": 0.234
 }
 },
 "fh": {
@@ -667488,9 +667500,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Bayern Munich to win (71%)",
+"pick": "Bayern Munich to win (67%)",
 "side": "H",
-"chance": 71,
+"chance": 67,
 "line": null,
 "star": false,
 "book_price": [
@@ -667529,7 +667541,7 @@
 "pick": "Over 5.5",
 "side": "over",
 "line": 5.5,
-"chance": 78,
+"chance": 77,
 "normal": 49,
 "star": true,
 "estimate": false
@@ -667541,7 +667553,7 @@
 "pick": "Under 5.5",
 "side": "under",
 "line": 5.5,
-"chance": 81,
+"chance": 78,
 "normal": 71,
 "star": false,
 "estimate": false
@@ -667573,7 +667585,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 77,
+"chance": 75,
 "normal": 69,
 "star": false,
 "estimate": false
@@ -667597,7 +667609,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 77,
+"chance": 76,
 "normal": 52,
 "star": true,
 "estimate": false
@@ -667749,8 +667761,8 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 68,
-"min_odds": 1.5,
+"chance": 64,
+"min_odds": 1.6,
 "value": true,
 "star": false
 },
@@ -667761,8 +667773,8 @@
 "pick": "Under 2.5",
 "side": "under",
 "line": 2.5,
-"chance": 72,
-"min_odds": 1.4,
+"chance": 71,
+"min_odds": 1.45,
 "value": true,
 "star": false
 },
@@ -667856,10 +667868,10 @@
 "key": "player_booked",
 "market": "Player to be booked",
 "label": "Player to be booked",
-"pick": "Olivier Deman (Werder Bremen)",
+"pick": "Amos Pieper (Werder Bremen)",
 "side": "player",
 "line": null,
-"player": "Olivier Deman",
+"player": "Amos Pieper",
 "team": "away",
 "chance": 18,
 "confirmed": false,
@@ -667875,20 +667887,6 @@
 "player": "Ludovit Reis",
 "team": "away",
 "stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_sot",
-"market": "Player shots on target",
-"label": "Player shots on target",
-"pick": "Niclas Füllkrug (Werder Bremen): 1+ shot on target",
-"side": "over",
-"line": 1,
-"player": "Niclas Füllkrug",
-"team": "away",
-"stat": "sot",
 "chance": 62,
 "confirmed": false,
 "star": false
@@ -667950,10 +667948,24 @@
 "star": false
 },
 {
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Marco Friedl (Werder Bremen): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Marco Friedl",
+"team": "away",
+"stat": "fouls",
+"chance": 52,
+"confirmed": false,
+"star": false
+},
+{
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Bayern Munich fouls: Under 10.5 + Bayern Munich shots on target: Over 5.5 + Total bookings: Under 4.5",
+"pick": "Bayern Munich fouls: Under 10.5 + Werder Bremen shots on target: Under 5.5 + Total goals: Over 2.5 + Total tackles: Over 32.5",
 "side": null,
 "line": null,
 "legs": [
@@ -667970,10 +667982,10 @@
 "value": null
 },
 {
-"key": "home_sot",
-"label": "Bayern Munich shots on target",
-"pick": "Over 5.5",
-"side": "over",
+"key": "away_sot",
+"label": "Werder Bremen shots on target",
+"pick": "Under 5.5",
+"side": "under",
 "line": 5.5,
 "chance": 78,
 "player": null,
@@ -667982,12 +667994,24 @@
 "value": null
 },
 {
-"key": "total_cards",
-"label": "Total bookings",
-"pick": "Under 4.5",
-"side": "under",
-"line": 4.5,
+"key": "total_goals",
+"label": "Total goals",
+"pick": "Over 2.5",
+"side": "over",
+"line": 2.5,
 "chance": 77,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
+},
+{
+"key": "total_tackles",
+"label": "Total tackles",
+"pick": "Over 32.5",
+"side": "over",
+"line": 32.5,
+"chance": 76,
 "player": null,
 "team": null,
 "stat": null,
@@ -668000,73 +668024,73 @@
 ],
 "pre": {
 "goals_exp": [
-2.81,
-1.19
+2.72,
+1.28
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 33.03,
+"expected": 33.04,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 11.59,
+"expected": 11.6,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 7.86,
+"expected": 7.7,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.77,
+"expected": 3.96,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 1.15,
+"expected": 1.19,
 "phi": 0.9,
 "estimate": false
 },
 {
 "key": "away_cards",
-"expected": 1.92,
+"expected": 1.96,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 3.27,
+"expected": 3.38,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 8.37,
+"expected": 8.44,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 8.57,
+"expected": 8.67,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 6.62,
+"expected": 6.83,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 10.01,
+"expected": 9.86,
 "phi": 1.1,
 "estimate": true
 },
@@ -668132,58 +668156,58 @@
 },
 {
 "key": "free_kicks",
-"expected": 19.61,
+"expected": 19.78,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Aleksandar Pavlovic": 0.1392,
-"Alphonso Davies": 0.1252,
-"Bara Sapoko Ndiaye": 0.1775,
-"Dayot Upamecano": 0.2114,
-"Hiroki Ito": 0.1541,
-"Jamal Musiala": 0.1637,
-"Jonas Urbig": 0.1334,
-"Jonathan Tah": 0.1525,
-"Joshua Kimmich": 0.185,
-"Josip Stanisic": 0.2222,
-"Kim Min-Jae": 0.163,
-"Konrad Laimer": 0.3316,
-"Lennart Karl": 0.1098,
-"Luis Díaz": 0.1224,
-"Michael Olise": 0.185,
-"Nathaniel Brown": 0.112,
-"Noah Codjo-Evora": 0.1589,
-"Sacha Boey": 0.1611,
-"Serge Gnabry": 0.1565,
-"Sven Ulreich": 0.1667,
-"Tim Binder": 0.1835,
-"Tom Bischof": 0.1143,
-"": 0.194
+"Aleksandar Pavlovic": 0.144,
+"Alphonso Davies": 0.1295,
+"Bara Sapoko Ndiaye": 0.1837,
+"Dayot Upamecano": 0.2188,
+"Hiroki Ito": 0.1595,
+"Jamal Musiala": 0.1694,
+"Jonas Urbig": 0.138,
+"Jonathan Tah": 0.1578,
+"Joshua Kimmich": 0.1914,
+"Josip Stanisic": 0.2299,
+"Kim Min-Jae": 0.1687,
+"Konrad Laimer": 0.3432,
+"Lennart Karl": 0.1136,
+"Luis Díaz": 0.1266,
+"Michael Olise": 0.1914,
+"Nathaniel Brown": 0.1159,
+"Noah Codjo-Evora": 0.1645,
+"Sacha Boey": 0.1667,
+"Serge Gnabry": 0.1619,
+"Sven Ulreich": 0.1725,
+"Tim Binder": 0.1899,
+"Tom Bischof": 0.1183,
+"": 0.2007
 },
 "away": {
-"Amos Pieper": 0.1748,
-"Arthur": 0.1871,
-"Cedric Itten": 0.1473,
-"Chuki": 0.1786,
-"Dariusz Stalmach": 0.2064,
-"Eren Dinkci": 0.1095,
-"Justin Njinmah": 0.1529,
-"Karl Hein": 0.1027,
-"Ludovit Reis": 0.1748,
-"Marco Friedl": 0.1748,
-"Marco Grüll": 0.1915,
-"Mick Schmetgens": 0.2293,
-"Mitchell Weiser": 0.1394,
-"Niclas Füllkrug": 0.1748,
-"Olivier Deman": 0.2611,
-"Oskar Wójcik": 0.1574,
-"Paul Bright Max Erevbenagie": 0.1501,
-"Senne Lynen": 0.2006,
-"Youri Regeer": 0.1807,
-"": 0.1754
+"Amos Pieper": 0.1784,
+"Arthur": 0.191,
+"Cedric Itten": 0.1504,
+"Chuki": 0.1823,
+"Dariusz Stalmach": 0.2107,
+"Eren Dinkci": 0.1118,
+"Justin Njinmah": 0.1561,
+"Karl Hein": 0.1049,
+"Ludovit Reis": 0.1784,
+"Marco Friedl": 0.1784,
+"Marco Grüll": 0.1955,
+"Mick Schmetgens": 0.234,
+"Mitchell Weiser": 0.1423,
+"Niclas Füllkrug": 0.1784,
+"Olivier Deman": 0.2665,
+"Oskar Wójcik": 0.1607,
+"Paul Bright Max Erevbenagie": 0.1532,
+"Senne Lynen": 0.2047,
+"Youri Regeer": 0.1845,
+"": 0.1791
 }
 },
 "fh": {
@@ -671183,7 +671207,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 73,
+"chance": 72,
 "normal": 48,
 "star": true,
 "estimate": false
@@ -671234,13 +671258,11 @@
 "key": "away_fouls",
 "market": "Away fouls",
 "label": "Cardiff fouls",
-"pick": "Under 13.5",
-"side": "under",
-"line": 13.5,
-"chance": 79,
-"normal": 74,
-"star": false,
-"estimate": false
+"pick": "No tip",
+"side": null,
+"line": null,
+"skip": true,
+"star": false
 },
 {
 "key": "home_gk",
@@ -671387,8 +671409,8 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 62,
-"min_odds": 1.65,
+"chance": 63,
+"min_odds": 1.6,
 "value": true,
 "star": false
 },
@@ -671479,7 +671501,7 @@
 "player": "Jack Moylan",
 "team": "away",
 "stat": "sot",
-"chance": 62,
+"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -671602,8 +671624,8 @@
 ],
 "pre": {
 "goals_exp": [
-1.59,
-1.71
+1.6,
+1.69
 ],
 "markets": [
 {
@@ -671620,61 +671642,61 @@
 },
 {
 "key": "home_sot",
-"expected": 5.2,
+"expected": 5.24,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 5.08,
+"expected": 5.04,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 1.89,
+"expected": 1.9,
 "phi": 0.9,
 "estimate": false
 },
 {
 "key": "away_cards",
-"expected": 1.98,
+"expected": 2.0,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 4.07,
+"expected": 4.09,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 11.04,
+"expected": 11.05,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 11.05,
+"expected": 11.09,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 7.91,
+"expected": 7.87,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.43,
+"expected": 7.47,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 3.3,
+"expected": 3.29,
 "phi": 1.0,
 "estimate": false
 },
@@ -671734,60 +671756,60 @@
 },
 {
 "key": "free_kicks",
-"expected": 25.42,
+"expected": 25.47,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Adam Randell": 0.2085,
-"Bradley Collins": 0.1672,
-"Brian De Keersmaecker": 0.2482,
-"Cameron Pring": 0.2399,
-"Dominic Ballard": 0.1241,
-"Elijah Adebayo": 0.2509,
-"Elijah Morrison": 0.2224,
-"George Tanner": 0.1155,
-"Gibson Yah": 0.1561,
-"Jason Knight": 0.3014,
-"Jed Wallace": 0.1888,
-"Joe Williams": 0.2296,
-"Lisav Eissat": 0.2828,
-"Lorent Tolaj": 0.1742,
-"Luke McNally": 0.2991,
-"Noah Eile": 0.2381,
-"Rio Cardines": 0.1534,
-"Robert Atkinson": 0.194,
-"Robert Dickie": 0.1857,
-"Sam Bell": 0.183,
-"Sam Greenwood": 0.2186,
-"Sam Tickle": 0.131,
-"Scott Twine": 0.249,
-"Tomi Horvat": 0.2671,
-"Yu Hirakawa": 0.1361,
-"": 0.2309
+"Adam Randell": 0.2096,
+"Bradley Collins": 0.168,
+"Brian De Keersmaecker": 0.2495,
+"Cameron Pring": 0.2411,
+"Dominic Ballard": 0.1248,
+"Elijah Adebayo": 0.2523,
+"Elijah Morrison": 0.2236,
+"George Tanner": 0.1161,
+"Gibson Yah": 0.1569,
+"Jason Knight": 0.303,
+"Jed Wallace": 0.1898,
+"Joe Williams": 0.2308,
+"Lisav Eissat": 0.2843,
+"Lorent Tolaj": 0.1751,
+"Luke McNally": 0.3007,
+"Noah Eile": 0.2394,
+"Rio Cardines": 0.1542,
+"Robert Atkinson": 0.1951,
+"Robert Dickie": 0.1867,
+"Sam Bell": 0.184,
+"Sam Greenwood": 0.2198,
+"Sam Tickle": 0.1317,
+"Scott Twine": 0.2503,
+"Tomi Horvat": 0.2685,
+"Yu Hirakawa": 0.1368,
+"": 0.2321
 },
 "away": {
-"Alex Robertson": 0.2459,
-"Calum Scanlon": 0.1762,
-"Chris Willock": 0.0949,
-"Cian Ashford": 0.1298,
-"David Turnbull": 0.131,
-"Jack Moylan": 0.1418,
-"Jake Davies": 0.1765,
-"Joel Bagan": 0.3104,
-"Joel Colwill": 0.2407,
-"Krystian Bielik": 0.3399,
-"Nathan Trott": 0.0839,
-"Ollie Tanner": 0.1812,
-"Rob Tankiewicz": 0.1765,
-"Ronan Kpakio": 0.1277,
-"Rubin Colwill": 0.185,
-"Troy Perrett": 0.1765,
-"William Fish": 0.122,
-"Yousef Salech": 0.1567,
-"": 0.1798
+"Alex Robertson": 0.2484,
+"Calum Scanlon": 0.178,
+"Chris Willock": 0.0959,
+"Cian Ashford": 0.1311,
+"David Turnbull": 0.1323,
+"Jack Moylan": 0.1432,
+"Jake Davies": 0.1783,
+"Joel Bagan": 0.3136,
+"Joel Colwill": 0.2432,
+"Krystian Bielik": 0.3433,
+"Nathan Trott": 0.0848,
+"Ollie Tanner": 0.1831,
+"Rob Tankiewicz": 0.1783,
+"Ronan Kpakio": 0.129,
+"Rubin Colwill": 0.1868,
+"Troy Perrett": 0.1783,
+"William Fish": 0.1233,
+"Yousef Salech": 0.1583,
+"": 0.1816
 }
 },
 "fh": {
@@ -692194,9 +692216,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Valencia or draw (73%)",
+"pick": "Valencia or draw (72%)",
 "side": "HD",
-"chance": 73,
+"chance": 72,
 "line": null,
 "star": false
 },
@@ -692243,7 +692265,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 73,
+"chance": 72,
 "normal": 65,
 "star": false,
 "estimate": false
@@ -692289,7 +692311,7 @@
 "pick": "Over 10.5",
 "side": "over",
 "line": 10.5,
-"chance": 75,
+"chance": 76,
 "normal": 67,
 "star": false,
 "estimate": false
@@ -692461,7 +692483,7 @@
 "pick": "Over 12.5",
 "side": "over",
 "line": 12.5,
-"chance": 60,
+"chance": 61,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -692604,8 +692626,8 @@
 ],
 "pre": {
 "goals_exp": [
-1.44,
-1.05
+1.42,
+1.06
 ],
 "markets": [
 {
@@ -692622,19 +692644,19 @@
 },
 {
 "key": "home_sot",
-"expected": 4.55,
+"expected": 4.53,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.42,
+"expected": 3.45,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 2.37,
+"expected": 2.38,
 "phi": 0.9,
 "estimate": false
 },
@@ -692646,31 +692668,31 @@
 },
 {
 "key": "total_cards",
-"expected": 5.1,
+"expected": 5.12,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 12.84,
+"expected": 12.86,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 13.69,
+"expected": 13.71,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 6.85,
+"expected": 6.89,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.83,
+"expected": 7.8,
 "phi": 1.1,
 "estimate": true
 },
@@ -692736,38 +692758,38 @@
 },
 {
 "key": "free_kicks",
-"expected": 30.83,
+"expected": 30.87,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Aaron Mayol": 0.1786,
-"Aimar Blázquez": 0.1592,
-"Aliou Dieng": 0.1398,
-"Arnau Martínez": 0.15,
-"Arnaut Danjuma": 0.0984,
-"Copete": 0.1382,
-"César Tárrega": 0.1714,
-"Dani Raba": 0.2743,
-"David Otorbi": 0.1298,
-"Dimitri Foulquier": 0.1652,
-"Filip Ugrinic": 0.1049,
-"Guido Rodríguez": 0.3341,
-"Hugo Duro": 0.1573,
-"Javi Guerra": 0.1734,
-"Javier Guerra": 0.1872,
-"Jesús Vázquez": 0.1264,
-"José Gayà": 0.1714,
-"Justin de Haas": 0.2091,
-"Luis Rioja": 0.2,
-"Mouctar Diakhaby": 0.2274,
-"Pablo Maffeo": 0.2501,
-"Pepelu": 0.2239,
-"Stole Dimitrievski": 0.1526,
-"Umar Sadiq": 0.1216,
-"": 0.1683
+"Aaron Mayol": 0.1793,
+"Aimar Blázquez": 0.1599,
+"Aliou Dieng": 0.1404,
+"Arnau Martínez": 0.1507,
+"Arnaut Danjuma": 0.0988,
+"Copete": 0.1388,
+"César Tárrega": 0.1721,
+"Dani Raba": 0.2754,
+"David Otorbi": 0.1304,
+"Dimitri Foulquier": 0.1659,
+"Filip Ugrinic": 0.1054,
+"Guido Rodríguez": 0.3355,
+"Hugo Duro": 0.1579,
+"Javi Guerra": 0.1741,
+"Javier Guerra": 0.1879,
+"Jesús Vázquez": 0.1269,
+"José Gayà": 0.1721,
+"Justin de Haas": 0.21,
+"Luis Rioja": 0.2009,
+"Mouctar Diakhaby": 0.2283,
+"Pablo Maffeo": 0.2511,
+"Pepelu": 0.2248,
+"Stole Dimitrievski": 0.1532,
+"Umar Sadiq": 0.1222,
+"": 0.169
 },
 "away": {
 "Alejandro Santiago": 0.2169,
@@ -701590,9 +701612,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Nott'm Forest or draw (72%)",
+"pick": "Nott'm Forest or draw (73%)",
 "side": "HD",
-"chance": 72,
+"chance": 73,
 "line": null,
 "star": false
 },
@@ -701679,9 +701701,9 @@
 "pick": "Over 9.5",
 "side": "over",
 "line": 9.5,
-"chance": 76,
+"chance": 75,
 "normal": 64,
-"star": true,
+"star": false,
 "estimate": false
 },
 {
@@ -702040,31 +702062,31 @@
 ],
 "pre": {
 "goals_exp": [
-1.43,
+1.45,
 1.08
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 27.41,
+"expected": 27.44,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 8.13,
+"expected": 8.15,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 4.62,
+"expected": 4.64,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.49,
+"expected": 3.5,
 "phi": 1.1,
 "estimate": false
 },
@@ -702082,7 +702104,7 @@
 },
 {
 "key": "total_cards",
-"expected": 3.86,
+"expected": 3.85,
 "phi": 0.95,
 "estimate": false
 },
@@ -702094,25 +702116,25 @@
 },
 {
 "key": "away_fouls",
-"expected": 10.28,
+"expected": 10.27,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 6.56,
+"expected": 6.57,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 9.52,
+"expected": 9.56,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.51,
+"expected": 2.53,
 "phi": 1.0,
 "estimate": false
 },
@@ -702172,7 +702194,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 24.07,
+"expected": 24.06,
 "phi": 1.0,
 "estimate": false
 }
@@ -702289,7 +702311,7 @@
 "pick": "Under 29.5",
 "side": "under",
 "line": 29.5,
-"chance": 77,
+"chance": 78,
 "normal": 71,
 "star": false,
 "estimate": false
@@ -702348,13 +702370,11 @@
 "key": "total_cards",
 "market": "Total bookings",
 "label": "Total bookings",
-"pick": "Over 2.5",
-"side": "over",
-"line": 2.5,
-"chance": 81,
-"normal": 76,
-"star": false,
-"estimate": false
+"pick": "No tip",
+"side": null,
+"line": null,
+"skip": true,
+"star": false
 },
 {
 "key": "home_fouls",
@@ -702623,10 +702643,10 @@
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
-"pick": "Noah Sadiki (Sunderland): 1+ foul won",
+"pick": "Reinildo Mandava (Sunderland): 1+ foul won",
 "side": "over",
 "line": 1,
-"player": "Noah Sadiki",
+"player": "Reinildo Mandava",
 "team": "home",
 "stat": "fwon",
 "chance": 59,
@@ -702637,13 +702657,13 @@
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
-"pick": "Reinildo Mandava (Sunderland): 1+ foul won",
+"pick": "Noah Sadiki (Sunderland): 1+ foul won",
 "side": "over",
 "line": 1,
-"player": "Reinildo Mandava",
+"player": "Noah Sadiki",
 "team": "home",
 "stat": "fwon",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -702738,31 +702758,31 @@
 ],
 "pre": {
 "goals_exp": [
-1.41,
-1.18
+1.4,
+1.17
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 25.85,
+"expected": 25.81,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 8.33,
+"expected": 8.3,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 4.62,
+"expected": 4.59,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.72,
+"expected": 3.7,
 "phi": 1.1,
 "estimate": false
 },
@@ -702774,7 +702794,7 @@
 },
 {
 "key": "away_cards",
-"expected": 2.39,
+"expected": 2.4,
 "phi": 0.85,
 "estimate": false
 },
@@ -702798,19 +702818,19 @@
 },
 {
 "key": "home_gk",
-"expected": 6.81,
+"expected": 6.78,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.84,
+"expected": 7.81,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.59,
+"expected": 2.57,
 "phi": 1.0,
 "estimate": false
 },
@@ -702901,30 +702921,30 @@
 "": 0.1538
 },
 "away": {
-"Adam Wharton": 0.2324,
-"Anan Khalaili": 0.2582,
-"Axel Disasi": 0.1878,
-"Ben Chilwell": 0.2784,
-"Chris Richards": 0.1915,
-"Daichi Kamada": 0.1949,
-"Darío Osorio": 0.1964,
-"Dean Henderson": 0.1153,
-"Dwight McNeil": 0.1211,
-"Eddie Nketiah": 0.1768,
-"Evann Guessand": 0.1771,
-"Honest Ahanor": 0.2062,
-"Jaydee Canvot": 0.2189,
-"Jean-Philippe Mateta": 0.1736,
-"Jefferson Lerma": 0.3063,
-"Jørgen Strand Larsen": 0.1545,
-"Quinten Timber": 0.1548,
-"Takehiro Tomiyasu": 0.1639,
-"Tyrick Mitchell": 0.1013,
-"Will Hughes": 0.1635,
-"Yéremy Pino": 0.5352,
-"Zavier Gozo": 0.1862,
-"Óscar Mingueza": 0.1868,
-"": 0.1969
+"Adam Wharton": 0.2334,
+"Anan Khalaili": 0.2593,
+"Axel Disasi": 0.1886,
+"Ben Chilwell": 0.2796,
+"Chris Richards": 0.1923,
+"Daichi Kamada": 0.1957,
+"Darío Osorio": 0.1972,
+"Dean Henderson": 0.1158,
+"Dwight McNeil": 0.1216,
+"Eddie Nketiah": 0.1775,
+"Evann Guessand": 0.1778,
+"Honest Ahanor": 0.207,
+"Jaydee Canvot": 0.2198,
+"Jean-Philippe Mateta": 0.1743,
+"Jefferson Lerma": 0.3075,
+"Jørgen Strand Larsen": 0.1552,
+"Quinten Timber": 0.1554,
+"Takehiro Tomiyasu": 0.1646,
+"Tyrick Mitchell": 0.1017,
+"Will Hughes": 0.1642,
+"Yéremy Pino": 0.5374,
+"Zavier Gozo": 0.187,
+"Óscar Mingueza": 0.1876,
+"": 0.1977
 }
 },
 "fh": {
@@ -703004,9 +703024,9 @@
 "key": "total_shots",
 "market": "Total shots",
 "label": "Total shots",
-"pick": "Under 30.5",
-"side": "under",
-"line": 30.5,
+"pick": "Over 21.5",
+"side": "over",
+"line": 21.5,
 "chance": 81,
 "normal": 75,
 "star": false,
@@ -703019,7 +703039,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 80,
+"chance": 79,
 "normal": 72,
 "star": false,
 "estimate": false
@@ -703114,9 +703134,9 @@
 "key": "away_gk",
 "market": "Away goal kicks",
 "label": "Cagliari goal kicks",
-"pick": "Under 9.5",
-"side": "under",
-"line": 9.5,
+"pick": "Over 5.5",
+"side": "over",
+"line": 5.5,
 "star": false,
 "estimate": true
 },
@@ -703384,20 +703404,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Saúl Coco (Torino): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Saúl Coco",
-"team": "home",
-"stat": "fwon",
-"chance": 58,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_sot",
 "market": "Player shots on target",
 "label": "Player shots on target",
@@ -703422,6 +703428,20 @@
 "team": "away",
 "stat": "fouls",
 "chance": 58,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Saúl Coco (Torino): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Saúl Coco",
+"team": "home",
+"stat": "fwon",
+"chance": 57,
 "confirmed": false,
 "star": false
 },
@@ -703453,7 +703473,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 80,
+"chance": 79,
 "player": null,
 "team": null,
 "stat": null,
@@ -703496,37 +703516,37 @@
 "value": null
 }
 ],
-"chance": 36,
+"chance": 35,
 "star": false
 }
 ],
 "pre": {
 "goals_exp": [
-1.47,
+1.49,
 1.02
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 26.07,
+"expected": 26.09,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 8.19,
+"expected": 8.22,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 4.73,
+"expected": 4.76,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.38,
+"expected": 3.39,
 "phi": 1.1,
 "estimate": false
 },
@@ -703544,37 +703564,37 @@
 },
 {
 "key": "total_cards",
-"expected": 3.28,
+"expected": 3.27,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 11.66,
+"expected": 11.65,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 12.08,
+"expected": 12.07,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 6.63,
+"expected": 6.64,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.79,
+"expected": 7.82,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.49,
+"expected": 2.5,
 "phi": 1.0,
 "estimate": false
 },
@@ -703634,7 +703654,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 27.5,
+"expected": 27.48,
 "phi": 1.0,
 "estimate": false
 }
@@ -703767,7 +703787,7 @@
 "pick": "Over 24.5",
 "side": "over",
 "line": 24.5,
-"chance": 76,
+"chance": 75,
 "normal": 56,
 "star": true,
 "estimate": false
@@ -704096,6 +704116,20 @@
 "star": false
 },
 {
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Jay Robinson (Monza): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Jay Robinson",
+"team": "away",
+"stat": "fwon",
+"chance": 62,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -704106,20 +704140,6 @@
 "team": "away",
 "stat": "fouls",
 "chance": 62,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Jay Robinson (Monza): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Jay Robinson",
-"team": "away",
-"stat": "fwon",
-"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -704168,31 +704188,31 @@
 ],
 "pre": {
 "goals_exp": [
-1.5,
-1.26
+1.48,
+1.25
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 28.25,
+"expected": 28.22,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 9.18,
+"expected": 9.15,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 4.89,
+"expected": 4.87,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 4.13,
+"expected": 4.12,
 "phi": 1.1,
 "estimate": false
 },
@@ -704216,31 +704236,31 @@
 },
 {
 "key": "home_fouls",
-"expected": 10.23,
+"expected": 10.24,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 10.97,
+"expected": 10.98,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 5.96,
+"expected": 5.95,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 8.15,
+"expected": 8.12,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.75,
+"expected": 2.73,
 "phi": 1.0,
 "estimate": false
 },
@@ -704300,7 +704320,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 24.94,
+"expected": 24.96,
 "phi": 1.0,
 "estimate": false
 }
@@ -704675,7 +704695,7 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 60,
+"chance": 59,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -704843,30 +704863,30 @@
 "pre": {
 "goals_exp": [
 1.65,
-0.96
+0.97
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 26.66,
+"expected": 26.69,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 8.51,
+"expected": 8.54,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 5.12,
+"expected": 5.13,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.28,
+"expected": 3.31,
 "phi": 1.1,
 "estimate": false
 },
@@ -704902,19 +704922,19 @@
 },
 {
 "key": "home_gk",
-"expected": 6.78,
+"expected": 6.82,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.48,
+"expected": 7.49,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.6,
+"expected": 2.62,
 "phi": 1.0,
 "estimate": false
 },
@@ -705535,12 +705555,12 @@
 "pre": {
 "goals_exp": [
 1.9,
-1.4
+1.39
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 29.5,
+"expected": 29.51,
 "phi": 1.2,
 "estimate": false
 },
@@ -705552,19 +705572,19 @@
 },
 {
 "key": "home_sot",
-"expected": 5.76,
+"expected": 5.78,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 4.3,
+"expected": 4.28,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 1.91,
+"expected": 1.9,
 "phi": 0.9,
 "estimate": false
 },
@@ -705576,31 +705596,31 @@
 },
 {
 "key": "total_cards",
-"expected": 4.03,
+"expected": 4.02,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 10.01,
+"expected": 10.0,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 11.59,
+"expected": 11.58,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 7.39,
+"expected": 7.38,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 8.2,
+"expected": 8.22,
 "phi": 1.1,
 "estimate": true
 },
@@ -705666,34 +705686,34 @@
 },
 {
 "key": "free_kicks",
-"expected": 23.8,
+"expected": 23.78,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Berkay Yilmaz": 0.1552,
-"Christian Günter": 0.1972,
-"Cyriaque Irié": 0.1485,
-"Derry Scherhant": 0.0973,
-"Igor Matanovic": 0.2096,
-"Jordy Makengo": 0.1202,
-"Keisuke Goto": 0.1604,
-"Lucas Höler": 0.227,
-"Lukas Kübler": 0.0992,
-"Matthias Ginter": 0.1378,
-"Max Rosenfelder": 0.128,
-"Maximilian Eggestein": 0.1672,
-"Mio Backhaus": 0.1092,
-"Niklas Beste": 0.1887,
-"Philipp Lienhart": 0.2119,
-"Philipp Treu": 0.1279,
-"Rihito Yamamoto": 0.1967,
-"Vincenzo Grifo": 0.1431,
-"Yannick Engelhardt": 0.2487,
-"Yuito Suzuki": 0.1473,
-"": 0.1611
+"Berkay Yilmaz": 0.1544,
+"Christian Günter": 0.1962,
+"Cyriaque Irié": 0.1477,
+"Derry Scherhant": 0.0968,
+"Igor Matanovic": 0.2085,
+"Jordy Makengo": 0.1196,
+"Keisuke Goto": 0.1595,
+"Lucas Höler": 0.2258,
+"Lukas Kübler": 0.0987,
+"Matthias Ginter": 0.137,
+"Max Rosenfelder": 0.1273,
+"Maximilian Eggestein": 0.1664,
+"Mio Backhaus": 0.1086,
+"Niklas Beste": 0.1877,
+"Philipp Lienhart": 0.2108,
+"Philipp Treu": 0.1272,
+"Rihito Yamamoto": 0.1957,
+"Vincenzo Grifo": 0.1423,
+"Yannick Engelhardt": 0.2474,
+"Yuito Suzuki": 0.1466,
+"": 0.1602
 },
 "away": {
 "Ameen Al Dakhil": 0.1711,
@@ -705790,9 +705810,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Rangers or draw (83%)",
+"pick": "Rangers or draw (82%)",
 "side": "HD",
-"chance": 83,
+"chance": 82,
 "line": null,
 "star": false
 },
@@ -706063,18 +706083,6 @@
 "star": false
 },
 {
-"key": "away_sot",
-"market": "Higher price: Away shots on target",
-"label": "Hearts shots on target",
-"pick": "Under 5.5",
-"side": "under",
-"line": 5.5,
-"chance": 83,
-"min_odds": 1.25,
-"value": true,
-"star": false
-},
-{
 "key": "away_cards",
 "market": "Higher price: Away bookings",
 "label": "Hearts bookings",
@@ -706236,19 +706244,19 @@
 },
 {
 "key": "total_sot",
-"expected": 9.6,
+"expected": 9.61,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 5.94,
+"expected": 5.95,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 3.68,
+"expected": 3.67,
 "phi": 1.1,
 "estimate": false
 },
@@ -706278,19 +706286,19 @@
 },
 {
 "key": "away_fouls",
-"expected": 12.37,
+"expected": 12.36,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 5.58,
+"expected": 5.57,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 9.99,
+"expected": 10.0,
 "phi": 1.1,
 "estimate": true
 },
@@ -706356,7 +706364,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 28.51,
+"expected": 28.5,
 "phi": 1.0,
 "estimate": false
 }
@@ -706484,11 +706492,11 @@
 "key": "total_shots",
 "market": "Total shots",
 "label": "Total shots",
-"pick": "Under 29.5",
+"pick": "Under 27.5",
 "side": "under",
-"line": 29.5,
-"chance": 83,
-"normal": 70,
+"line": 27.5,
+"chance": 73,
+"normal": 60,
 "star": true,
 "estimate": false
 },
@@ -706769,18 +706777,6 @@
 "star": false
 },
 {
-"key": "free_kicks",
-"market": "Higher price: Total free kicks",
-"label": "Total free kicks",
-"pick": "Under 27.5",
-"side": "under",
-"line": 27.5,
-"chance": 58,
-"min_odds": 1.75,
-"value": true,
-"star": false
-},
-{
 "key": "player_booked",
 "market": "Player to be booked",
 "label": "Player to be booked",
@@ -706967,18 +706963,18 @@
 "pre": {
 "goals_exp": [
 1.02,
-1.62
+1.6
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 24.78,
+"expected": 24.74,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 8.46,
+"expected": 8.43,
 "phi": 1.0,
 "estimate": false
 },
@@ -706990,43 +706986,43 @@
 },
 {
 "key": "away_sot",
-"expected": 4.79,
+"expected": 4.75,
 "phi": 1.1,
 "estimate": false
 },
 {
 "key": "home_cards",
-"expected": 1.91,
+"expected": 1.92,
 "phi": 0.9,
 "estimate": false
 },
 {
 "key": "away_cards",
-"expected": 2.14,
+"expected": 2.15,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 4.0,
+"expected": 4.01,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 10.77,
+"expected": 10.78,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 11.83,
+"expected": 11.85,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_gk",
-"expected": 7.49,
+"expected": 7.44,
 "phi": 1.1,
 "estimate": true
 },
@@ -707038,7 +707034,7 @@
 },
 {
 "key": "total_goals",
-"expected": 2.63,
+"expected": 2.61,
 "phi": 1.0,
 "estimate": false
 },
@@ -707098,59 +707094,59 @@
 },
 {
 "key": "free_kicks",
-"expected": 26.32,
+"expected": 26.35,
 "phi": 1.0,
 "estimate": false
 }
 ],
 "squad": {
 "home": {
-"Aleix Febas": 0.1935,
-"Andrei Radu": 0.1108,
-"Andrés Antañón": 0.1405,
-"Borja Iglesias": 0.1581,
-"Couhaib Driouech": 0.1698,
-"Ferran Jutglà": 0.1326,
-"Hugo Burcio": 0.1541,
-"Hugo González": 0.1783,
-"Hugo Álvarez": 0.0987,
-"Iago Aspas": 0.1632,
-"Ilaix Moriba": 0.192,
-"Javi Galán": 0.1866,
-"Javi Rodríguez": 0.1981,
-"Javi Rueda": 0.2656,
-"Jones El-Abdellaoui": 0.1584,
-"Marcos Alonso": 0.2558,
-"Pablo Durán": 0.1382,
-"Sebastián Cáceres": 0.1708,
-"Sergio Carreira": 0.1625,
-"Williot Swedberg": 0.2143,
-"Yoel Lago": 0.2718,
-"Álvaro Núñez": 0.1281,
-"Ángel Arcos": 0.1783,
-"": 0.1817
+"Aleix Febas": 0.1945,
+"Andrei Radu": 0.1114,
+"Andrés Antañón": 0.1412,
+"Borja Iglesias": 0.1589,
+"Couhaib Driouech": 0.1707,
+"Ferran Jutglà": 0.1333,
+"Hugo Burcio": 0.1549,
+"Hugo González": 0.1793,
+"Hugo Álvarez": 0.0993,
+"Iago Aspas": 0.1641,
+"Ilaix Moriba": 0.193,
+"Javi Galán": 0.1876,
+"Javi Rodríguez": 0.1991,
+"Javi Rueda": 0.2669,
+"Jones El-Abdellaoui": 0.1593,
+"Marcos Alonso": 0.2571,
+"Pablo Durán": 0.1389,
+"Sebastián Cáceres": 0.1717,
+"Sergio Carreira": 0.1634,
+"Williot Swedberg": 0.2154,
+"Yoel Lago": 0.2732,
+"Álvaro Núñez": 0.1287,
+"Ángel Arcos": 0.1793,
+"": 0.1827
 },
 "away": {
-"Alejandro Grimaldo": 0.1238,
-"Arnau Ortiz": 0.2167,
-"Cristian Romero": 0.2272,
-"Daniel Martinez": 0.1633,
-"Dávid Hancko": 0.1217,
-"Giuliano Simeone": 0.2214,
-"Jan Oblak": 0.0858,
-"Johnny Cardoso": 0.247,
-"Jonathan David": 0.1654,
-"Julián Álvarez": 0.1093,
-"Koke": 0.1115,
-"Lee Kang-In": 0.1617,
-"Marc Pubill": 0.3332,
-"Marcos Llorente": 0.1843,
-"Morten Hjulmand": 0.241,
-"Pablo Barrios": 0.1619,
-"Robin Le Normand": 0.2894,
-"Rodrigo Mendoza": 0.2009,
-"Álex Baena": 0.2276,
-"": 0.1931
+"Alejandro Grimaldo": 0.1243,
+"Arnau Ortiz": 0.2177,
+"Cristian Romero": 0.2283,
+"Daniel Martinez": 0.1641,
+"Dávid Hancko": 0.1222,
+"Giuliano Simeone": 0.2224,
+"Jan Oblak": 0.0862,
+"Johnny Cardoso": 0.2482,
+"Jonathan David": 0.1662,
+"Julián Álvarez": 0.1098,
+"Koke": 0.112,
+"Lee Kang-In": 0.1624,
+"Marc Pubill": 0.3347,
+"Marcos Llorente": 0.1851,
+"Morten Hjulmand": 0.2421,
+"Pablo Barrios": 0.1627,
+"Robin Le Normand": 0.2908,
+"Rodrigo Mendoza": 0.2018,
+"Álex Baena": 0.2287,
+"": 0.194
 }
 },
 "fh": {
