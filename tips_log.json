@@ -674599,7 +674599,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 79,
+"chance": 80,
 "normal": 74,
 "star": false,
 "estimate": false
@@ -674822,7 +674822,8 @@
 "chance": 73,
 "min_odds": 1.4,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "away_corners",
@@ -674985,7 +674986,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 79,
+"chance": 80,
 "player": null,
 "team": null,
 "stat": null,
@@ -675016,7 +675017,7 @@
 "value": null
 }
 ],
-"chance": 38,
+"chance": 39,
 "star": false
 }
 ],
@@ -675413,7 +675414,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 75,
+"chance": 74,
 "normal": 58,
 "star": true,
 "estimate": false
@@ -675496,11 +675497,11 @@
 "key": "away_tackles",
 "market": "Away tackles",
 "label": "Cardiff tackles",
-"pick": "Under 15.5",
+"pick": "Under 14.5",
 "side": "under",
-"line": 15.5,
-"chance": 78,
-"normal": 48,
+"line": 14.5,
+"chance": 72,
+"normal": 42,
 "star": true,
 "estimate": false
 },
@@ -675546,7 +675547,7 @@
 "side": "over",
 "line": 0.5,
 "chance": 61,
-"min_odds": 1.7,
+"min_odds": 1.65,
 "value": true,
 "star": false
 },
@@ -675661,13 +675662,13 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Scott Twine (Bristol City): 1+ foul",
+"pick": "Joel Bagan (Cardiff): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Scott Twine",
-"team": "home",
+"player": "Joel Bagan",
+"team": "away",
 "stat": "fouls",
-"chance": 55,
+"chance": 56,
 "confirmed": false,
 "star": false
 },
@@ -675675,11 +675676,11 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Joel Bagan (Cardiff): 1+ foul",
+"pick": "Scott Twine (Bristol City): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Joel Bagan",
-"team": "away",
+"player": "Scott Twine",
+"team": "home",
 "stat": "fouls",
 "chance": 55,
 "confirmed": false,
@@ -676084,7 +676085,8 @@
 "chance": 83,
 "normal": 69,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_offsides",
@@ -676195,18 +676197,6 @@
 "star": false
 },
 {
-"key": "home_fouls",
-"market": "Higher price: Home fouls",
-"label": "Millwall fouls",
-"pick": "Over 9.5",
-"side": "over",
-"line": 9.5,
-"chance": 58,
-"min_odds": 1.75,
-"value": true,
-"star": false
-},
-{
 "key": "away_offsides",
 "market": "Higher price: Away offsides",
 "label": "Charlton offsides",
@@ -676270,20 +676260,6 @@
 "star": false
 },
 {
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Zak Sturge (Millwall): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Zak Sturge",
-"team": "home",
-"stat": "fouls",
-"chance": 60,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -676293,6 +676269,20 @@
 "player": "Mark Sykes",
 "team": "home",
 "stat": "shots",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Zak Sturge (Millwall): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Zak Sturge",
+"team": "home",
+"stat": "fouls",
 "chance": 60,
 "confirmed": false,
 "star": false
@@ -677652,7 +677642,8 @@
 "chance": 71,
 "min_odds": 1.45,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "away_fouls",
@@ -677783,7 +677774,7 @@
 "player": "Matthew Pollock",
 "team": "home",
 "stat": "fouls",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -678346,11 +678337,13 @@
 "key": "away_tackles",
 "market": "Away tackles",
 "label": "Newcastle tackles",
-"pick": "No tip",
-"side": null,
-"line": null,
-"skip": true,
-"star": false
+"pick": "Under 18.5",
+"side": "under",
+"line": 18.5,
+"chance": 75,
+"normal": 70,
+"star": false,
+"estimate": false
 },
 {
 "key": "free_kicks",
@@ -678384,7 +678377,8 @@
 "chance": 80,
 "min_odds": 1.3,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "total_cards",
@@ -678502,20 +678496,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Joe Willock (Newcastle): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Joe Willock",
-"team": "away",
-"stat": "fwon",
-"chance": 61,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -678525,6 +678505,20 @@
 "player": "Jacob Ramsey",
 "team": "away",
 "stat": "shots",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Joe Willock (Newcastle): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Joe Willock",
+"team": "away",
+"stat": "fwon",
 "chance": 60,
 "confirmed": false,
 "star": false
@@ -678868,7 +678862,8 @@
 "side": "HD",
 "chance": 83,
 "line": null,
-"star": false
+"star": false,
+"best": "safe"
 },
 {
 "key": "total_shots",
@@ -679224,6 +679219,20 @@
 "star": false
 },
 {
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Jorge Salinas (Santander): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Jorge Salinas",
+"team": "away",
+"stat": "fouls",
+"chance": 62,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -679234,20 +679243,6 @@
 "team": "away",
 "stat": "fwon",
 "chance": 62,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Jorge Salinas (Santander): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Jorge Salinas",
-"team": "away",
-"stat": "fouls",
-"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -679868,7 +679863,8 @@
 "chance": 72,
 "min_odds": 1.4,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "away_cards",
@@ -679987,7 +679983,7 @@
 "player": "Mariano Troilo",
 "team": "away",
 "stat": "fouls",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -680460,13 +680456,11 @@
 "key": "home_offsides",
 "market": "Home offsides",
 "label": "Benevento offsides",
-"pick": "Under 2.5",
-"side": "under",
-"line": 2.5,
-"chance": 83,
-"normal": 74,
-"star": false,
-"estimate": false
+"pick": "No tip",
+"side": null,
+"line": null,
+"skip": true,
+"star": false
 },
 {
 "key": "away_offsides",
@@ -681146,7 +681140,8 @@
 "chance": 83,
 "normal": 70,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_gk",
@@ -681301,7 +681296,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 61,
+"chance": 62,
 "min_odds": 1.65,
 "value": true,
 "star": false
@@ -681316,7 +681311,8 @@
 "chance": 77,
 "min_odds": 1.3,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "home_corners",
@@ -681384,20 +681380,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Michele Besaggio (Avellino): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Michele Besaggio",
-"team": "away",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -681421,7 +681403,7 @@
 "player": "Fabio Abiuso",
 "team": "home",
 "stat": "shots",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -681454,10 +681436,24 @@
 "star": false
 },
 {
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Michael Venturi (Avellino): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Michael Venturi",
+"team": "away",
+"stat": "fwon",
+"chance": 58,
+"confirmed": false,
+"star": false
+},
+{
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Gabriele Parlanti (Carrarese): 1+ foul won + Fabio Abiuso (Carrarese): 1+ foul won + Avellino offsides: Under 1.5 + Match result: Carrarese or draw (74%)",
+"pick": "Gabriele Parlanti (Carrarese): 1+ foul won + Raffaele Russo (Avellino): 1+ foul won + Avellino offsides: Under 1.5 + Match result: Carrarese or draw (74%)",
 "side": null,
 "line": null,
 "legs": [
@@ -681476,12 +681472,12 @@
 {
 "key": "pl_fwon",
 "label": "Player fouls won",
-"pick": "Fabio Abiuso (Carrarese): 1+ foul won",
+"pick": "Raffaele Russo (Avellino): 1+ foul won",
 "side": "over",
 "line": 1,
 "chance": 79,
-"player": "Fabio Abiuso",
-"team": "home",
+"player": "Raffaele Russo",
+"team": "away",
 "stat": "fwon",
 "value": null
 },
@@ -681510,7 +681506,7 @@
 "value": null
 }
 ],
-"chance": 39,
+"chance": 40,
 "star": false
 }
 ],
@@ -681802,7 +681798,8 @@
 "chance": 83,
 "normal": 71,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_cards",
@@ -682004,7 +682001,7 @@
 "side": "under",
 "line": 2.5,
 "chance": 59,
-"min_odds": 1.75,
+"min_odds": 1.7,
 "value": true,
 "star": false
 },
@@ -682149,7 +682146,7 @@
 "player": "Tommaso Maggioni",
 "team": "home",
 "stat": "fwon",
-"chance": 53,
+"chance": 52,
 "confirmed": false,
 "star": false
 },
@@ -682171,7 +682168,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Christian Pierobon (Juve Stabia): 1+ foul won + Simone Trimboli (Mantova): 1+ foul won + Juve Stabia fouls: Over 11.5 + Mantova offsides: Over 0.5",
+"pick": "Christian Pierobon (Juve Stabia): 1+ foul won + Juve Stabia fouls: Over 11.5 + Simone Trimboli (Mantova): 1+ foul won + Mantova offsides: Over 0.5",
 "side": null,
 "line": null,
 "legs": [
@@ -682188,18 +682185,6 @@
 "value": null
 },
 {
-"key": "pl_fwon",
-"label": "Player fouls won",
-"pick": "Simone Trimboli (Mantova): 1+ foul won",
-"side": "over",
-"line": 1,
-"chance": 80,
-"player": "Simone Trimboli",
-"team": "away",
-"stat": "fwon",
-"value": null
-},
-{
 "key": "home_fouls",
 "label": "Juve Stabia fouls",
 "pick": "Over 11.5",
@@ -682209,6 +682194,18 @@
 "player": null,
 "team": null,
 "stat": null,
+"value": null
+},
+{
+"key": "pl_fwon",
+"label": "Player fouls won",
+"pick": "Simone Trimboli (Mantova): 1+ foul won",
+"side": "over",
+"line": 1,
+"chance": 79,
+"player": "Simone Trimboli",
+"team": "away",
+"stat": "fwon",
 "value": null
 },
 {
@@ -682619,7 +682616,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 82,
+"chance": 81,
 "normal": 75,
 "star": false,
 "estimate": false
@@ -682641,7 +682638,7 @@
 "pick": "Over 0.5",
 "side": "over",
 "line": 0.5,
-"chance": 76,
+"chance": 77,
 "normal": 68,
 "star": false,
 "estimate": false
@@ -682741,7 +682738,7 @@
 "pick": "Under 2.5",
 "side": "under",
 "line": 2.5,
-"chance": 63,
+"chance": 64,
 "min_odds": 1.6,
 "value": true,
 "star": false
@@ -682795,20 +682792,6 @@
 "player": "Giovanni Giunti",
 "team": "home",
 "stat": "fouls",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Cristian Shpendi (Cesena): 2+ shots",
-"side": "over",
-"line": 2,
-"player": "Cristian Shpendi",
-"team": "away",
-"stat": "shots",
 "chance": 62,
 "confirmed": false,
 "star": false
@@ -682870,6 +682853,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Marco Dalla Vecchia (Cesena): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Marco Dalla Vecchia",
+"team": "away",
+"stat": "shots",
+"chance": 59,
+"confirmed": false,
+"star": false
+},
+{
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
@@ -682919,7 +682916,7 @@
 "pick": "Over 0.5",
 "side": "over",
 "line": 0.5,
-"chance": 76,
+"chance": 77,
 "player": null,
 "team": null,
 "stat": null,
@@ -683338,7 +683335,8 @@
 "chance": 83,
 "normal": 59,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "total_corners",
@@ -683447,7 +683445,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 59,
+"chance": 60,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -683471,7 +683469,7 @@
 "pick": "Under 0.5",
 "side": "under",
 "line": 0.5,
-"chance": 58,
+"chance": 59,
 "min_odds": 1.75,
 "value": true,
 "star": false
@@ -683570,20 +683568,6 @@
 "star": false
 },
 {
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Aljosa Vasic (Sudtirol): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Aljosa Vasic",
-"team": "away",
-"stat": "fouls",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -683594,6 +683578,20 @@
 "team": "away",
 "stat": "shots",
 "chance": 62,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Aljosa Vasic (Sudtirol): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Aljosa Vasic",
+"team": "away",
+"stat": "shots",
+"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -683970,7 +683968,8 @@
 "chance": 83,
 "normal": 65,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_sot",
@@ -684089,7 +684088,7 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 83,
+"chance": 82,
 "normal": 57,
 "star": true,
 "estimate": false
@@ -684111,7 +684110,7 @@
 "pick": "Under 1.5",
 "side": "under",
 "line": 1.5,
-"chance": 75,
+"chance": 76,
 "normal": 50,
 "star": true,
 "estimate": false
@@ -684243,7 +684242,7 @@
 "pick": "Under 23.5",
 "side": "under",
 "line": 23.5,
-"chance": 64,
+"chance": 63,
 "min_odds": 1.6,
 "value": true,
 "star": false
@@ -684302,20 +684301,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Jonathan Burkardt (Ein Frankfurt): 2+ shots",
-"side": "over",
-"line": 2,
-"player": "Jonathan Burkardt",
-"team": "away",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -684367,6 +684352,20 @@
 "player": "Afonso Moreira",
 "team": "home",
 "stat": "fouls",
+"chance": 56,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Jonathan Burkardt (Ein Frankfurt): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Jonathan Burkardt",
+"team": "away",
+"stat": "fwon",
 "chance": 56,
 "confirmed": false,
 "star": false
@@ -684831,7 +684830,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 78,
+"chance": 77,
 "normal": 70,
 "star": false,
 "estimate": false
@@ -685628,7 +685627,8 @@
 "chance": 71,
 "min_odds": 1.45,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "away_sot",
@@ -686163,7 +686163,7 @@
 "pick": "Under 12.5",
 "side": "under",
 "line": 12.5,
-"chance": 80,
+"chance": 81,
 "normal": 73,
 "star": false,
 "estimate": false
@@ -686283,7 +686283,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 79,
+"chance": 78,
 "normal": 70,
 "star": false,
 "estimate": false
@@ -686525,66 +686525,6 @@
 "stat": "fouls",
 "chance": 58,
 "confirmed": false,
-"star": false
-},
-{
-"key": "bet_builder",
-"market": "Bet builder",
-"label": "Bet builder",
-"pick": "Total shots on target: Under 12.5 + Hamburg tackles: Over 13.5 + Total bookings: Over 2.5 + Elversberg fouls: Over 9.5",
-"side": null,
-"line": null,
-"legs": [
-{
-"key": "total_sot",
-"label": "Total shots on target",
-"pick": "Under 12.5",
-"side": "under",
-"line": 12.5,
-"chance": 80,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
-},
-{
-"key": "away_tackles",
-"label": "Hamburg tackles",
-"pick": "Over 13.5",
-"side": "over",
-"line": 13.5,
-"chance": 80,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
-},
-{
-"key": "total_cards",
-"label": "Total bookings",
-"pick": "Over 2.5",
-"side": "over",
-"line": 2.5,
-"chance": 79,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
-},
-{
-"key": "home_fouls",
-"label": "Elversberg fouls",
-"pick": "Over 9.5",
-"side": "over",
-"line": 9.5,
-"chance": 79,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
-}
-],
-"chance": 48,
 "star": false
 }
 ],
@@ -687174,6 +687114,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Josh Laurent (Burnley): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Josh Laurent",
+"team": "home",
+"stat": "shots",
+"chance": 62,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -687188,16 +687142,16 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Josh Laurent (Burnley): 1+ shot",
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "George Hirst (Stoke): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Josh Laurent",
-"team": "home",
-"stat": "shots",
-"chance": 61,
+"player": "George Hirst",
+"team": "away",
+"stat": "fouls",
+"chance": 62,
 "confirmed": false,
 "star": false
 },
@@ -687211,20 +687165,6 @@
 "player": "Largie Ramazani",
 "team": "home",
 "stat": "fwon",
-"chance": 61,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "George Hirst (Stoke): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "George Hirst",
-"team": "away",
-"stat": "fouls",
 "chance": 61,
 "confirmed": false,
 "star": false
@@ -687271,7 +687211,7 @@
 "pick": "Josh Cullen (Burnley): 1+ foul won",
 "side": "over",
 "line": 1,
-"chance": 78,
+"chance": 77,
 "player": "Josh Cullen",
 "team": "home",
 "stat": "fwon",
@@ -687314,7 +687254,7 @@
 "value": null
 }
 ],
-"chance": 37,
+"chance": 36,
 "star": false
 }
 ],
@@ -687818,7 +687758,8 @@
 "chance": 73,
 "min_odds": 1.4,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "total_cards",
@@ -689339,7 +689280,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 61,
+"chance": 62,
 "min_odds": 1.65,
 "value": true,
 "star": false
@@ -689351,7 +689292,7 @@
 "pick": "Over 9.5",
 "side": "over",
 "line": 9.5,
-"chance": 61,
+"chance": 60,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -689363,7 +689304,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 65,
+"chance": 66,
 "min_odds": 1.55,
 "value": true,
 "star": false
@@ -689981,7 +689922,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 81,
+"chance": 80,
 "normal": 58,
 "star": true,
 "estimate": false
@@ -690005,10 +689946,11 @@
 "pick": "Under 2.5",
 "side": "under",
 "line": 2.5,
-"chance": 82,
+"chance": 83,
 "normal": 67,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "total_corners",
@@ -690090,7 +690032,8 @@
 "chance": 72,
 "min_odds": 1.4,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "away_fouls",
@@ -690191,7 +690134,7 @@
 "player": "Cyle Larin",
 "team": "home",
 "stat": "fouls",
-"chance": 59,
+"chance": 60,
 "confirmed": false,
 "star": false
 },
@@ -690255,7 +690198,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Southampton fouls: Under 11.5 + Southampton offsides: Under 2.5 + Finn Azaz (Southampton): 2+ shots",
+"pick": "Southampton fouls: Under 11.5 + Total offsides: Under 4.5 + Finn Azaz (Southampton): 2+ shots + Total shots: Over 25.5",
 "side": null,
 "line": null,
 "legs": [
@@ -690272,12 +690215,12 @@
 "value": null
 },
 {
-"key": "home_offsides",
-"label": "Southampton offsides",
-"pick": "Under 2.5",
+"key": "total_offsides",
+"label": "Total offsides",
+"pick": "Under 4.5",
 "side": "under",
-"line": 2.5,
-"chance": 76,
+"line": 4.5,
+"chance": 80,
 "player": null,
 "team": null,
 "stat": null,
@@ -690294,9 +690237,21 @@
 "team": "home",
 "stat": "shots",
 "value": null
+},
+{
+"key": "total_shots",
+"label": "Total shots",
+"pick": "Over 25.5",
+"side": "over",
+"line": 25.5,
+"chance": 74,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
 }
 ],
-"chance": 40,
+"chance": 42,
 "star": false
 }
 ],
@@ -690685,7 +690640,7 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 75,
+"chance": 74,
 "normal": 58,
 "star": true,
 "estimate": false
@@ -690709,7 +690664,7 @@
 "pick": "Under 2.5",
 "side": "under",
 "line": 2.5,
-"chance": 76,
+"chance": 77,
 "normal": 67,
 "star": false,
 "estimate": false
@@ -690770,11 +690725,11 @@
 "key": "away_tackles",
 "market": "Away tackles",
 "label": "QPR tackles",
-"pick": "Under 16.5",
+"pick": "Under 15.5",
 "side": "under",
-"line": 16.5,
-"chance": 77,
-"normal": 58,
+"line": 15.5,
+"chance": 72,
+"normal": 48,
 "star": true,
 "estimate": false
 },
@@ -690963,7 +690918,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Glen Kamara (QPR): 1+ foul won + Total goals: Under 3.5 + QPR tackles: Under 16.5 + QPR offsides: Under 2.5",
+"pick": "Glen Kamara (QPR): 1+ foul won + Total goals: Under 3.5 + QPR offsides: Under 2.5 + Total tackles: Under 31.5",
 "side": null,
 "line": null,
 "legs": [
@@ -690992,11 +690947,11 @@
 "value": null
 },
 {
-"key": "away_tackles",
-"label": "QPR tackles",
-"pick": "Under 16.5",
+"key": "away_offsides",
+"label": "QPR offsides",
+"pick": "Under 2.5",
 "side": "under",
-"line": 16.5,
+"line": 2.5,
 "chance": 77,
 "player": null,
 "team": null,
@@ -691004,19 +690959,19 @@
 "value": null
 },
 {
-"key": "away_offsides",
-"label": "QPR offsides",
-"pick": "Under 2.5",
+"key": "total_tackles",
+"label": "Total tackles",
+"pick": "Under 31.5",
 "side": "under",
-"line": 2.5,
-"chance": 76,
+"line": 31.5,
+"chance": 75,
 "player": null,
 "team": null,
 "stat": null,
 "value": null
 }
 ],
-"chance": 43,
+"chance": 42,
 "star": false
 }
 ],
@@ -692364,6 +692319,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Alex Iwobi (Fulham): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Alex Iwobi",
+"team": "away",
+"stat": "shots",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -692374,20 +692343,6 @@
 "team": "away",
 "stat": "fouls",
 "chance": 60,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Alex Iwobi (Fulham): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Alex Iwobi",
-"team": "away",
-"stat": "shots",
-"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -692409,7 +692364,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Total shots on target: Under 10.5 + Calvin Bassey (Fulham): 1+ foul won + Leeds fouls: Under 12.5 + Jayden Bogle (Leeds): 1+ foul won",
+"pick": "Total shots on target: Under 10.5 + Leeds fouls: Under 12.5 + Jayden Bogle (Leeds): 1+ foul won + Calvin Bassey (Fulham): 1+ foul won",
 "side": null,
 "line": null,
 "legs": [
@@ -692423,18 +692378,6 @@
 "player": null,
 "team": null,
 "stat": null,
-"value": null
-},
-{
-"key": "pl_fwon",
-"label": "Player fouls won",
-"pick": "Calvin Bassey (Fulham): 1+ foul won",
-"side": "over",
-"line": 1,
-"chance": 80,
-"player": "Calvin Bassey",
-"team": "away",
-"stat": "fwon",
 "value": null
 },
 {
@@ -692458,6 +692401,18 @@
 "chance": 79,
 "player": "Jayden Bogle",
 "team": "home",
+"stat": "fwon",
+"value": null
+},
+{
+"key": "pl_fwon",
+"label": "Player fouls won",
+"pick": "Calvin Bassey (Fulham): 1+ foul won",
+"side": "over",
+"line": 1,
+"chance": 79,
+"player": "Calvin Bassey",
+"team": "away",
 "stat": "fwon",
 "value": null
 }
@@ -693001,7 +692956,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 66,
+"chance": 65,
 "min_odds": 1.55,
 "value": true,
 "star": false
@@ -693097,11 +693052,11 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Oliver McBurnie (Hull): 1+ foul",
+"pick": "Josko Gvardiol (Man City): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Oliver McBurnie",
-"team": "away",
+"player": "Josko Gvardiol",
+"team": "home",
 "stat": "fouls",
 "chance": 62,
 "confirmed": false,
@@ -693111,13 +693066,13 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Josko Gvardiol (Man City): 1+ foul",
+"pick": "Oliver McBurnie (Hull): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Josko Gvardiol",
-"team": "home",
+"player": "Oliver McBurnie",
+"team": "away",
 "stat": "fouls",
-"chance": 61,
+"chance": 62,
 "confirmed": false,
 "star": false
 },
@@ -693164,15 +693119,15 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Marc Guéhi (Man City): 1+ foul won",
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Abdukodir Khusanov (Man City): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Marc Guéhi",
+"player": "Abdukodir Khusanov",
 "team": "home",
-"stat": "fwon",
+"stat": "fouls",
 "chance": 53,
 "confirmed": false,
 "star": false
@@ -693790,20 +693745,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Lyall Cameron (Dundee United): 2+ shots",
-"side": "over",
-"line": 2,
-"player": "Lyall Cameron",
-"team": "home",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_sot",
 "market": "Player shots on target",
 "label": "Player shots on target",
@@ -693818,6 +693759,34 @@
 "star": false
 },
 {
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Kevin Ciubotaru (Dundee United): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Kevin Ciubotaru",
+"team": "home",
+"stat": "fouls",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_sot",
+"market": "Player shots on target",
+"label": "Player shots on target",
+"pick": "Lyall Cameron (Dundee United): 1+ shot on target",
+"side": "over",
+"line": 1,
+"player": "Lyall Cameron",
+"team": "home",
+"stat": "sot",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -693828,20 +693797,6 @@
 "team": "away",
 "stat": "fwon",
 "chance": 60,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Kevin Ciubotaru (Dundee United): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Kevin Ciubotaru",
-"team": "home",
-"stat": "fouls",
-"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -694545,7 +694500,7 @@
 "player": "Josh Mulligan",
 "team": "home",
 "stat": "fwon",
-"chance": 58,
+"chance": 57,
 "confirmed": false,
 "star": false
 },
@@ -694581,7 +694536,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Jason Holt (St Johnstone): 1+ foul won + Kai Fotheringham (St Johnstone): 1+ foul won + Match result: Hibernian or draw (78%) + Hibernian shots on target: Over 3.5",
+"pick": "Jason Holt (St Johnstone): 1+ foul won + Match result: Hibernian or draw (78%) + Hibernian shots on target: Over 3.5 + Jamie McGrath (Hibernian): 1+ foul won",
 "side": null,
 "line": null,
 "legs": [
@@ -694593,18 +694548,6 @@
 "line": 1,
 "chance": 80,
 "player": "Jason Holt",
-"team": "away",
-"stat": "fwon",
-"value": null
-},
-{
-"key": "pl_fwon",
-"label": "Player fouls won",
-"pick": "Kai Fotheringham (St Johnstone): 1+ foul won",
-"side": "over",
-"line": 1,
-"chance": 79,
-"player": "Kai Fotheringham",
 "team": "away",
 "stat": "fwon",
 "value": null
@@ -694632,9 +694575,21 @@
 "team": null,
 "stat": null,
 "value": null
+},
+{
+"key": "pl_fwon",
+"label": "Player fouls won",
+"pick": "Jamie McGrath (Hibernian): 1+ foul won",
+"side": "over",
+"line": 1,
+"chance": 78,
+"player": "Jamie McGrath",
+"team": "home",
+"stat": "fwon",
+"value": null
 }
 ],
-"chance": 48,
+"chance": 46,
 "star": false
 }
 ],
@@ -695226,20 +695181,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Lukas Fadinger (Motherwell): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Lukas Fadinger",
-"team": "home",
-"stat": "fwon",
-"chance": 60,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -695249,6 +695190,20 @@
 "player": "Joseph Hodge",
 "team": "home",
 "stat": "shots",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Lukas Fadinger (Motherwell): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Lukas Fadinger",
+"team": "home",
+"stat": "fwon",
 "chance": 59,
 "confirmed": false,
 "star": false
@@ -696360,7 +696315,8 @@
 "chance": 83,
 "normal": 70,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "total_sot",
@@ -697487,7 +697443,7 @@
 "player": "Niccolò Corrado",
 "team": "home",
 "stat": "shots",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -698642,11 +698598,14 @@
 "key": "total_offsides",
 "market": "Total offsides",
 "label": "Total offsides",
-"pick": "No tip",
-"side": null,
-"line": null,
-"skip": true,
-"star": false
+"pick": "Over 2.5",
+"side": "over",
+"line": 2.5,
+"chance": 83,
+"normal": 60,
+"star": true,
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_offsides",
@@ -698851,6 +698810,20 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
+"pick": "Neil El Aynaoui (RB Leipzig): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Neil El Aynaoui",
+"team": "home",
+"stat": "fouls",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
 "pick": "Rômulo (RB Leipzig): 1+ foul",
 "side": "over",
 "line": 1,
@@ -698871,20 +698844,6 @@
 "player": "Antonio Nusa",
 "team": "home",
 "stat": "sot",
-"chance": 60,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Neil El Aynaoui (RB Leipzig): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Neil El Aynaoui",
-"team": "home",
-"stat": "fouls",
 "chance": 60,
 "confirmed": false,
 "star": false
@@ -699260,7 +699219,8 @@
 "chance": 83,
 "normal": 70,
 "star": true,
-"estimate": false
+"estimate": false,
+"best": "safe"
 },
 {
 "key": "home_cards",
@@ -699510,7 +699470,8 @@
 "chance": 75,
 "min_odds": 1.35,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "total_corners",
@@ -699593,13 +699554,13 @@
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
-"pick": "Alex Freeman (Villarreal): 1+ foul won",
+"pick": "Ante Budimir (Osasuna): 1+ foul won",
 "side": "over",
 "line": 1,
-"player": "Alex Freeman",
-"team": "away",
+"player": "Ante Budimir",
+"team": "home",
 "stat": "fwon",
-"chance": 62,
+"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -699607,11 +699568,11 @@
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
-"pick": "Ante Budimir (Osasuna): 1+ foul won",
+"pick": "Alex Freeman (Villarreal): 1+ foul won",
 "side": "over",
 "line": 1,
-"player": "Ante Budimir",
-"team": "home",
+"player": "Alex Freeman",
+"team": "away",
 "stat": "fwon",
 "chance": 61,
 "confirmed": false,
@@ -699649,22 +699610,10 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Tajon Buchanan (Villarreal): 1+ foul won + Villarreal fouls: Under 13.5 + Osasuna shots on target: Under 5.5",
+"pick": "Villarreal fouls: Under 13.5 + Tajon Buchanan (Villarreal): 1+ foul won + Osasuna shots on target: Under 5.5",
 "side": null,
 "line": null,
 "legs": [
-{
-"key": "pl_fwon",
-"label": "Player fouls won",
-"pick": "Tajon Buchanan (Villarreal): 1+ foul won",
-"side": "over",
-"line": 1,
-"chance": 79,
-"player": "Tajon Buchanan",
-"team": "away",
-"stat": "fwon",
-"value": null
-},
 {
 "key": "away_fouls",
 "label": "Villarreal fouls",
@@ -699675,6 +699624,18 @@
 "player": null,
 "team": null,
 "stat": null,
+"value": null
+},
+{
+"key": "pl_fwon",
+"label": "Player fouls won",
+"pick": "Tajon Buchanan (Villarreal): 1+ foul won",
+"side": "over",
+"line": 1,
+"chance": 78,
+"player": "Tajon Buchanan",
+"team": "away",
+"stat": "fwon",
 "value": null
 },
 {
@@ -699690,7 +699651,7 @@
 "value": null
 }
 ],
-"chance": 39,
+"chance": 38,
 "star": false
 }
 ],
@@ -700203,7 +700164,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 66,
+"chance": 67,
 "min_odds": 1.55,
 "value": true,
 "star": false
@@ -700327,7 +700288,7 @@
 "player": "Dominik Szoboszlai",
 "team": "home",
 "stat": "shots",
-"chance": 56,
+"chance": 57,
 "confirmed": false,
 "star": false
 },
@@ -701422,11 +701383,13 @@
 "key": "total_cards",
 "market": "Total bookings",
 "label": "Total bookings",
-"pick": "No tip",
-"side": null,
-"line": null,
-"skip": true,
-"star": false
+"pick": "Over 2.5",
+"side": "over",
+"line": 2.5,
+"chance": 76,
+"normal": 70,
+"star": false,
+"estimate": false
 },
 {
 "key": "home_fouls",
@@ -701755,7 +701718,7 @@
 "player": "Andrea Cambiaso",
 "team": "away",
 "stat": "shots",
-"chance": 56,
+"chance": 57,
 "confirmed": false,
 "star": false
 },
@@ -701763,7 +701726,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Total shots: Over 22.5 + Juventus corners: Over 2.5 + Total tackles: Under 36.5 + Match result: Roma or draw (75%)",
+"pick": "Total shots: Over 22.5 + Total bookings: Over 2.5 + Juventus corners: Over 2.5 + Total tackles: Under 36.5",
 "side": null,
 "line": null,
 "legs": [
@@ -701774,6 +701737,18 @@
 "side": "over",
 "line": 22.5,
 "chance": 79,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
+},
+{
+"key": "total_cards",
+"label": "Total bookings",
+"pick": "Over 2.5",
+"side": "over",
+"line": 2.5,
+"chance": 76,
 "player": null,
 "team": null,
 "stat": null,
@@ -701802,21 +701777,9 @@
 "team": null,
 "stat": null,
 "value": null
-},
-{
-"key": "result",
-"label": "Match result",
-"pick": "Roma or draw (75%)",
-"side": "HD",
-"line": null,
-"chance": 75,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
 }
 ],
-"chance": 39,
+"chance": 41,
 "star": false
 }
 ],
@@ -702369,10 +702332,11 @@
 "pick": "Under 4.5",
 "side": "under",
 "line": 4.5,
-"chance": 71,
+"chance": 72,
 "min_odds": 1.4,
 "value": true,
-"star": false
+"star": false,
+"best": "value"
 },
 {
 "key": "home_fouls",
@@ -702381,7 +702345,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 64,
+"chance": 63,
 "min_odds": 1.6,
 "value": true,
 "star": false
@@ -702450,20 +702414,6 @@
 "star": false
 },
 {
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Anthony Gordon (Barcelona): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Anthony Gordon",
-"team": "home",
-"stat": "fouls",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -702506,6 +702456,20 @@
 "star": false
 },
 {
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Anthony Gordon (Barcelona): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Anthony Gordon",
+"team": "home",
+"stat": "fwon",
+"chance": 57,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -702537,7 +702501,7 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Total offsides: Over 2.5 + Total tackles: Over 30.5 + Total shots: Over 28.5 + Dani Olmo (Barcelona): 1+ foul won",
+"pick": "Total offsides: Over 2.5 + Total tackles: Over 30.5 + Total shots: Over 28.5 + Anthony Gordon (Barcelona): 2+ shots",
 "side": null,
 "line": null,
 "legs": [
@@ -702578,19 +702542,19 @@
 "value": null
 },
 {
-"key": "pl_fwon",
-"label": "Player fouls won",
-"pick": "Dani Olmo (Barcelona): 1+ foul won",
+"key": "pl_shots",
+"label": "Player shots",
+"pick": "Anthony Gordon (Barcelona): 2+ shots",
 "side": "over",
-"line": 1,
+"line": 2,
 "chance": 75,
-"player": "Dani Olmo",
+"player": "Anthony Gordon",
 "team": "home",
-"stat": "fwon",
+"stat": "shots",
 "value": null
 }
 ],
-"chance": 45,
+"chance": 44,
 "star": false
 }
 ],
@@ -703071,7 +703035,7 @@
 "pick": "Over 16.5",
 "side": "over",
 "line": 16.5,
-"chance": 72,
+"chance": 73,
 "normal": 52,
 "star": true,
 "estimate": false
@@ -703155,18 +703119,6 @@
 "line": 5.5,
 "chance": 63,
 "min_odds": 1.6,
-"value": true,
-"star": false
-},
-{
-"key": "free_kicks",
-"market": "Higher price: Total free kicks",
-"label": "Total free kicks",
-"pick": "Over 30.5",
-"side": "over",
-"line": 30.5,
-"chance": 58,
-"min_odds": 1.75,
 "value": true,
 "star": false
 },
@@ -703999,7 +703951,7 @@
 "player": "Kevin Nisbet",
 "team": "home",
 "stat": "shots",
-"chance": 55,
+"chance": 56,
 "confirmed": false,
 "star": false
 },
@@ -704689,7 +704641,7 @@
 "player": "Andrei Ratiu",
 "team": "home",
 "stat": "shots",
-"chance": 61,
+"chance": 62,
 "confirmed": false,
 "star": false
 },
@@ -704722,20 +704674,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Pathé Ciss (Vallecano): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Pathé Ciss",
-"team": "home",
-"stat": "shots",
-"chance": 57,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -704745,6 +704683,20 @@
 "player": "Florian Lejeune",
 "team": "home",
 "stat": "fouls",
+"chance": 58,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Pathé Ciss (Vallecano): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Pathé Ciss",
+"team": "home",
+"stat": "shots",
 "chance": 57,
 "confirmed": false,
 "star": false
@@ -705347,7 +705299,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 58,
+"chance": 59,
 "min_odds": 1.75,
 "value": true,
 "star": false
@@ -705365,25 +705317,13 @@
 "star": false
 },
 {
-"key": "home_fouls",
-"market": "Higher price: Home fouls",
-"label": "Brighton fouls",
-"pick": "Under 12.5",
-"side": "under",
-"line": 12.5,
-"chance": 58,
-"min_odds": 1.75,
-"value": true,
-"star": false
-},
-{
 "key": "free_kicks",
 "market": "Higher price: Total free kicks",
 "label": "Total free kicks",
 "pick": "Under 27.5",
 "side": "under",
 "line": 27.5,
-"chance": 62,
+"chance": 61,
 "min_odds": 1.65,
 "value": true,
 "star": false
@@ -705470,20 +705410,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Sasa Lukic (Ipswich): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Sasa Lukic",
-"team": "away",
-"stat": "fwon",
-"chance": 58,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -705493,6 +705419,20 @@
 "player": "Issa Diop",
 "team": "away",
 "stat": "fouls",
+"chance": 57,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Sasa Lukic (Ipswich): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Sasa Lukic",
+"team": "away",
+"stat": "fwon",
 "chance": 57,
 "confirmed": false,
 "star": false
@@ -706152,15 +706092,15 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Xaver Schlager (Nott'm Forest): 1+ shot",
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Liam Delap (Nott'm Forest): 1+ foul won",
 "side": "over",
 "line": 1,
-"player": "Xaver Schlager",
+"player": "Liam Delap",
 "team": "home",
-"stat": "shots",
+"stat": "fwon",
 "chance": 62,
 "confirmed": false,
 "star": false
@@ -706857,7 +706797,7 @@
 "player": "Nordi Mukiele",
 "team": "home",
 "stat": "shots",
-"chance": 60,
+"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -706890,15 +706830,15 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Wilson Isidor (Sunderland): 1+ foul won",
+"key": "pl_sot",
+"market": "Player shots on target",
+"label": "Player shots on target",
+"pick": "Wilson Isidor (Sunderland): 1+ shot on target",
 "side": "over",
 "line": 1,
 "player": "Wilson Isidor",
 "team": "home",
-"stat": "fwon",
+"stat": "sot",
 "chance": 55,
 "confirmed": false,
 "star": false
@@ -707529,7 +707469,7 @@
 "pick": "Over 9.5",
 "side": "over",
 "line": 9.5,
-"chance": 66,
+"chance": 65,
 "min_odds": 1.55,
 "value": true,
 "star": false
@@ -708021,7 +707961,7 @@
 "pick": "Over 6.5",
 "side": "over",
 "line": 6.5,
-"chance": 80,
+"chance": 81,
 "normal": 72,
 "star": false,
 "estimate": false
@@ -708268,7 +708208,7 @@
 "side": "over",
 "line": 2.5,
 "chance": 71,
-"min_odds": 1.45,
+"min_odds": 1.4,
 "value": true,
 "star": false
 },
@@ -708809,7 +708749,7 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 80,
+"chance": 79,
 "normal": 62,
 "star": true,
 "estimate": false
@@ -709007,7 +708947,7 @@
 "player": "Franck Tchaouna",
 "team": "home",
 "stat": "shots",
-"chance": 61,
+"chance": 62,
 "confirmed": false,
 "star": false
 },
@@ -709071,11 +709011,11 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Emiliano Pattarello (Arezzo): 1+ foul",
+"pick": "Jacopo Petriccione (Catanzaro): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Emiliano Pattarello",
-"team": "away",
+"player": "Jacopo Petriccione",
+"team": "home",
 "stat": "fouls",
 "chance": 59,
 "confirmed": false,
@@ -709415,7 +709355,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 77,
+"chance": 78,
 "normal": 72,
 "star": false,
 "estimate": false
@@ -709491,7 +709431,7 @@
 "pick": "Under 1.5",
 "side": "under",
 "line": 1.5,
-"chance": 79,
+"chance": 80,
 "normal": 56,
 "star": true,
 "estimate": false
@@ -709715,10 +709655,22 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Igor Matanovic (Freiburg): 1+ shot on target + Total shots on target: Under 12.5 + Freiburg offsides: Under 1.5",
+"pick": "Freiburg offsides: Under 1.5 + Igor Matanovic (Freiburg): 1+ shot on target + Total shots on target: Under 12.5",
 "side": null,
 "line": null,
 "legs": [
+{
+"key": "home_offsides",
+"label": "Freiburg offsides",
+"pick": "Under 1.5",
+"side": "under",
+"line": 1.5,
+"chance": 80,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
+},
 {
 "key": "pl_sot",
 "label": "Player shots on target",
@@ -709742,21 +709694,9 @@
 "team": null,
 "stat": null,
 "value": null
-},
-{
-"key": "home_offsides",
-"label": "Freiburg offsides",
-"pick": "Under 1.5",
-"side": "under",
-"line": 1.5,
-"chance": 79,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
 }
 ],
-"chance": 40,
+"chance": 41,
 "star": false
 }
 ],
@@ -710099,7 +710039,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 82,
+"chance": 83,
 "normal": 75,
 "star": false,
 "estimate": false
@@ -711641,7 +711581,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 74,
+"chance": 73,
 "normal": 38,
 "star": true,
 "estimate": false
@@ -711856,15 +711796,15 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Dennis Johnsen (Palermo): 1+ foul won",
+"key": "pl_sot",
+"market": "Player shots on target",
+"label": "Player shots on target",
+"pick": "Dennis Johnsen (Palermo): 1+ shot on target",
 "side": "over",
 "line": 1,
 "player": "Dennis Johnsen",
 "team": "home",
-"stat": "fwon",
+"stat": "sot",
 "chance": 62,
 "confirmed": false,
 "star": false
@@ -712323,7 +712263,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 79,
+"chance": 80,
 "normal": 72,
 "star": false,
 "estimate": false
@@ -712576,6 +712516,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Adam Daghim (Hoffenheim): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Adam Daghim",
+"team": "away",
+"stat": "shots",
+"chance": 62,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -712586,20 +712540,6 @@
 "team": "away",
 "stat": "fwon",
 "chance": 62,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Adam Daghim (Hoffenheim): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Adam Daghim",
-"team": "away",
-"stat": "shots",
-"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -712685,7 +712625,7 @@
 "pick": "Over 2.5",
 "side": "over",
 "line": 2.5,
-"chance": 79,
+"chance": 80,
 "player": null,
 "team": null,
 "stat": null,
@@ -713211,7 +713151,7 @@
 "pick": "Over 11.5",
 "side": "over",
 "line": 11.5,
-"chance": 82,
+"chance": 83,
 "normal": 77,
 "star": false,
 "estimate": false
@@ -713329,7 +713269,7 @@
 "pick": "Under 28.5",
 "side": "under",
 "line": 28.5,
-"chance": 68,
+"chance": 67,
 "min_odds": 1.5,
 "value": true,
 "star": false
@@ -713388,16 +713328,16 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Bruno Fernandes (Man United): 2+ shots",
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Bruno Fernandes (Man United): 1+ foul",
 "side": "over",
-"line": 2,
+"line": 1,
 "player": "Bruno Fernandes",
 "team": "away",
-"stat": "shots",
-"chance": 62,
+"stat": "fouls",
+"chance": 60,
 "confirmed": false,
 "star": false
 },
@@ -713411,7 +713351,7 @@
 "player": "Youri Tielemans",
 "team": "away",
 "stat": "fouls",
-"chance": 59,
+"chance": 60,
 "confirmed": false,
 "star": false
 },
@@ -714090,6 +714030,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Kingsley Ehizibue (Genoa): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Kingsley Ehizibue",
+"team": "home",
+"stat": "shots",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -714125,20 +714079,6 @@
 "side": "over",
 "line": 1,
 "player": "Mikael Ellertsson",
-"team": "home",
-"stat": "shots",
-"chance": 60,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Kingsley Ehizibue (Genoa): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Kingsley Ehizibue",
 "team": "home",
 "stat": "shots",
 "chance": 60,
@@ -714519,7 +714459,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 76,
+"chance": 77,
 "normal": 69,
 "star": false,
 "estimate": false
@@ -714793,8 +714733,8 @@
 "pick": "Over 31.5",
 "side": "over",
 "line": 31.5,
-"chance": 67,
-"min_odds": 1.5,
+"chance": 66,
+"min_odds": 1.55,
 "value": true,
 "star": false
 },
@@ -714897,11 +714837,11 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Víctor Chust (Elche): 1+ foul",
+"pick": "Denis Suárez (Alaves): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Víctor Chust",
-"team": "away",
+"player": "Denis Suárez",
+"team": "home",
 "stat": "fouls",
 "chance": 59,
 "confirmed": false,
@@ -714911,10 +714851,10 @@
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
-"pick": "Roy Revivo (Elche): 1+ foul",
+"pick": "Víctor Chust (Elche): 1+ foul",
 "side": "over",
 "line": 1,
-"player": "Roy Revivo",
+"player": "Víctor Chust",
 "team": "away",
 "stat": "fouls",
 "chance": 59,
@@ -715311,7 +715251,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 74,
+"chance": 75,
 "normal": 67,
 "star": false,
 "estimate": false
@@ -715588,20 +715528,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Dani Requena (Levante): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Dani Requena",
-"team": "away",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -715644,20 +715570,6 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Aïssa Mandi (Levante): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Aïssa Mandi",
-"team": "away",
-"stat": "fwon",
-"chance": 58,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
@@ -715668,6 +715580,34 @@
 "team": "home",
 "stat": "shots",
 "chance": 57,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Aïssa Mandi (Levante): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Aïssa Mandi",
+"team": "away",
+"stat": "fwon",
+"chance": 57,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Martín Satriano (Getafe): 3+ shots",
+"side": "over",
+"line": 3,
+"player": "Martín Satriano",
+"team": "home",
+"stat": "shots",
+"chance": 55,
 "confirmed": false,
 "star": false
 },
@@ -716329,7 +716269,7 @@
 "player": "Soufian El-Faouzi",
 "team": "home",
 "stat": "shots",
-"chance": 58,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -717490,13 +717430,11 @@
 "key": "total_offsides",
 "market": "Total offsides",
 "label": "Total offsides",
-"pick": "Under 3.5",
-"side": "under",
-"line": 3.5,
-"chance": 72,
-"normal": 50,
-"star": true,
-"estimate": false
+"pick": "No tip",
+"side": null,
+"line": null,
+"skip": true,
+"star": false
 },
 {
 "key": "home_offsides",
@@ -717683,7 +717621,7 @@
 "pick": "Under 26.5",
 "side": "under",
 "line": 26.5,
-"chance": 68,
+"chance": 67,
 "min_odds": 1.5,
 "value": true,
 "star": false
@@ -718116,9 +718054,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Ath Bilbao or draw (74%)",
+"pick": "Ath Bilbao or draw (75%)",
 "side": "HD",
-"chance": 74,
+"chance": 75,
 "line": null,
 "star": false
 },
@@ -718151,7 +718089,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 77,
+"chance": 78,
 "normal": 71,
 "star": false,
 "estimate": false
@@ -718217,7 +718155,7 @@
 "pick": "Under 11.5",
 "side": "under",
 "line": 11.5,
-"chance": 72,
+"chance": 73,
 "normal": 41,
 "star": true,
 "estimate": false
@@ -718376,7 +718314,7 @@
 "side": "under",
 "line": 4.5,
 "chance": 59,
-"min_odds": 1.75,
+"min_odds": 1.7,
 "value": true,
 "star": false
 },
@@ -718387,7 +718325,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 59,
+"chance": 60,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -718510,15 +718448,29 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Cucho Hernández (Betis): 1+ foul won",
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Cucho Hernández (Betis): 2+ shots",
 "side": "over",
-"line": 1,
+"line": 2,
 "player": "Cucho Hernández",
 "team": "away",
-"stat": "fwon",
+"stat": "shots",
+"chance": 60,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_fouls",
+"market": "Player fouls",
+"label": "Player fouls",
+"pick": "Isco (Betis): 1+ foul",
+"side": "over",
+"line": 1,
+"player": "Isco",
+"team": "away",
+"stat": "fouls",
 "chance": 60,
 "confirmed": false,
 "star": false
@@ -718532,20 +718484,6 @@
 "line": 1,
 "player": "Oihan Sancet",
 "team": "home",
-"stat": "fouls",
-"chance": 59,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_fouls",
-"market": "Player fouls",
-"label": "Player fouls",
-"pick": "Isco (Betis): 1+ foul",
-"side": "over",
-"line": 1,
-"player": "Isco",
-"team": "away",
 "stat": "fouls",
 "chance": 59,
 "confirmed": false,
@@ -718614,25 +718552,25 @@
 ],
 "pre": {
 "goals_exp": [
-1.72,
+1.74,
 1.18
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 27.66,
+"expected": 27.68,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 9.32,
+"expected": 9.34,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 5.39,
+"expected": 5.42,
 "phi": 1.15,
 "estimate": false
 },
@@ -718656,19 +718594,19 @@
 },
 {
 "key": "total_cards",
-"expected": 4.08,
+"expected": 4.07,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 12.89,
+"expected": 12.88,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "away_fouls",
-"expected": 9.88,
+"expected": 9.87,
 "phi": 1.0,
 "estimate": false
 },
@@ -718680,13 +718618,13 @@
 },
 {
 "key": "away_gk",
-"expected": 8.36,
+"expected": 8.39,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 2.9,
+"expected": 2.91,
 "phi": 1.0,
 "estimate": false
 },
@@ -718746,7 +718684,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 27.07,
+"expected": 27.05,
 "phi": 1.0,
 "estimate": false
 }
@@ -718872,9 +718810,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Chelsea or draw (72%)",
+"pick": "Chelsea or draw (73%)",
 "side": "HD",
-"chance": 72,
+"chance": 73,
 "line": null,
 "star": false
 },
@@ -718931,7 +718869,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 74,
+"chance": 73,
 "normal": 54,
 "star": true,
 "estimate": false
@@ -718952,13 +718890,11 @@
 "key": "total_cards",
 "market": "Total bookings",
 "label": "Total bookings",
-"pick": "Over 3.5",
-"side": "over",
-"line": 3.5,
-"chance": 83,
-"normal": 58,
-"star": true,
-"estimate": false
+"pick": "No tip",
+"side": null,
+"line": null,
+"skip": true,
+"star": false
 },
 {
 "key": "home_fouls",
@@ -719125,7 +719061,7 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 68,
+"chance": 69,
 "min_odds": 1.5,
 "value": true,
 "star": false
@@ -719139,18 +719075,6 @@
 "line": 6.5,
 "chance": 62,
 "min_odds": 1.65,
-"value": true,
-"star": false
-},
-{
-"key": "home_fouls",
-"market": "Higher price: Home fouls",
-"label": "Chelsea fouls",
-"pick": "Under 12.5",
-"side": "under",
-"line": 12.5,
-"chance": 58,
-"min_odds": 1.75,
 "value": true,
 "star": false
 },
@@ -719241,7 +719165,7 @@
 "player": "Nicolas Jackson",
 "team": "away",
 "stat": "shots",
-"chance": 61,
+"chance": 62,
 "confirmed": false,
 "star": false
 },
@@ -719269,7 +719193,7 @@
 "player": "Ian Maatsen",
 "team": "away",
 "stat": "fouls",
-"chance": 57,
+"chance": 58,
 "confirmed": false,
 "star": false
 },
@@ -719364,8 +719288,8 @@
 ],
 "pre": {
 "goals_exp": [
-1.88,
-1.42
+1.89,
+1.41
 ],
 "markets": [
 {
@@ -719382,13 +719306,13 @@
 },
 {
 "key": "home_sot",
-"expected": 5.7,
+"expected": 5.71,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 4.37,
+"expected": 4.35,
 "phi": 1.1,
 "estimate": false
 },
@@ -719400,13 +719324,13 @@
 },
 {
 "key": "away_cards",
-"expected": 2.93,
+"expected": 2.92,
 "phi": 0.85,
 "estimate": false
 },
 {
 "key": "total_cards",
-"expected": 5.76,
+"expected": 5.75,
 "phi": 0.95,
 "estimate": false
 },
@@ -719418,7 +719342,7 @@
 },
 {
 "key": "away_fouls",
-"expected": 12.17,
+"expected": 12.16,
 "phi": 1.0,
 "estimate": false
 },
@@ -719430,13 +719354,13 @@
 },
 {
 "key": "away_gk",
-"expected": 8.32,
+"expected": 8.33,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 3.29,
+"expected": 3.3,
 "phi": 1.0,
 "estimate": false
 },
@@ -719496,7 +719420,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 27.53,
+"expected": 27.52,
 "phi": 1.0,
 "estimate": false
 }
@@ -719524,26 +719448,26 @@
 "": 0.1916
 },
 "away": {
-"Alysson": 0.2753,
-"Boubacar Kamara": 0.1879,
-"Brian Madjo": 0.2752,
-"Emiliano Buendía": 0.3128,
-"George Hemmings": 0.1653,
-"Ian Maatsen": 0.3414,
-"Ibrahim Mbaye": 0.1543,
-"Johan Manzambi": 0.2089,
-"John McGinn": 0.3487,
-"João Gomes": 0.4208,
-"Leon Goretzka": 0.2111,
-"Matty Cash": 0.4416,
-"Nicolas Jackson": 0.2618,
-"Pau Torres": 0.1636,
-"Ross Barkley": 0.1957,
-"Taylor Harwood-Bellis": 0.1615,
-"Tyrone Mings": 0.2148,
-"Victor Lindelöf": 0.145,
-"Zion Suzuki": 0.145,
-"": 0.2261
+"Alysson": 0.2743,
+"Boubacar Kamara": 0.1872,
+"Brian Madjo": 0.2743,
+"Emiliano Buendía": 0.3117,
+"George Hemmings": 0.1648,
+"Ian Maatsen": 0.3403,
+"Ibrahim Mbaye": 0.1538,
+"Johan Manzambi": 0.2081,
+"John McGinn": 0.3475,
+"João Gomes": 0.4194,
+"Leon Goretzka": 0.2104,
+"Matty Cash": 0.4401,
+"Nicolas Jackson": 0.2609,
+"Pau Torres": 0.1631,
+"Ross Barkley": 0.195,
+"Taylor Harwood-Bellis": 0.1609,
+"Tyrone Mings": 0.2141,
+"Victor Lindelöf": 0.1445,
+"Zion Suzuki": 0.1445,
+"": 0.2253
 }
 },
 "fh": {
