@@ -719208,7 +719208,7 @@
 "pick": "Under 3.5",
 "side": "under",
 "line": 3.5,
-"chance": 68,
+"chance": 67,
 "min_odds": 1.5,
 "value": true,
 "star": false,
@@ -719316,6 +719316,20 @@
 "star": false
 },
 {
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Jacopo Segre (Palermo): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Jacopo Segre",
+"team": "home",
+"stat": "shots",
+"chance": 62,
+"confirmed": true,
+"star": false
+},
+{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -719354,20 +719368,6 @@
 "team": "away",
 "stat": "fouls",
 "chance": 61,
-"confirmed": true,
-"star": false
-},
-{
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Jacopo Segre (Palermo): 1+ foul won",
-"side": "over",
-"line": 1,
-"player": "Jacopo Segre",
-"team": "home",
-"stat": "fwon",
-"chance": 60,
 "confirmed": true,
 "star": false
 },
@@ -719702,9 +719702,9 @@
 "key": "result",
 "market": "Match result",
 "label": "Match result",
-"pick": "Hoffenheim or draw (77%)",
+"pick": "Hoffenheim or draw (78%)",
 "side": "AD",
-"chance": 77,
+"chance": 78,
 "line": null,
 "star": false
 },
@@ -719715,9 +719715,9 @@
 "pick": "Over 25.5",
 "side": "over",
 "line": 25.5,
-"chance": 75,
+"chance": 74,
 "normal": 63,
-"star": true,
+"star": false,
 "estimate": false
 },
 {
@@ -719727,7 +719727,7 @@
 "pick": "Under 12.5",
 "side": "under",
 "line": 12.5,
-"chance": 79,
+"chance": 80,
 "normal": 73,
 "star": false,
 "estimate": false
@@ -719739,7 +719739,7 @@
 "pick": "Under 5.5",
 "side": "under",
 "line": 5.5,
-"chance": 73,
+"chance": 75,
 "normal": 50,
 "star": true,
 "estimate": false
@@ -719751,7 +719751,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 83,
+"chance": 82,
 "normal": 60,
 "star": true,
 "estimate": false,
@@ -719813,9 +719813,9 @@
 "key": "home_gk",
 "market": "Home goal kicks",
 "label": "Union Berlin goal kicks",
-"pick": "Over 7.5",
+"pick": "Over 6.5",
 "side": "over",
-"line": 7.5,
+"line": 6.5,
 "star": false,
 "estimate": true
 },
@@ -719952,8 +719952,8 @@
 "pick": "Over 8.5",
 "side": "over",
 "line": 8.5,
-"chance": 67,
-"min_odds": 1.5,
+"chance": 65,
+"min_odds": 1.55,
 "value": true,
 "star": false
 },
@@ -719964,8 +719964,8 @@
 "pick": "Over 4.5",
 "side": "over",
 "line": 4.5,
-"chance": 70,
-"min_odds": 1.45,
+"chance": 69,
+"min_odds": 1.5,
 "value": true,
 "star": false,
 "best": "value"
@@ -720034,15 +720034,29 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Adam Daghim (Hoffenheim): 1+ shot",
+"key": "pl_sot",
+"market": "Player shots on target",
+"label": "Player shots on target",
+"pick": "Andrej Ilić (Union Berlin): 1+ shot on target",
 "side": "over",
 "line": 1,
-"player": "Adam Daghim",
+"player": "Andrej Ilić",
+"team": "home",
+"stat": "sot",
+"chance": 62,
+"confirmed": true,
+"star": false
+},
+{
+"key": "pl_fwon",
+"market": "Player fouls won",
+"label": "Player fouls won",
+"pick": "Fisnik Asllani (Hoffenheim): 1+ foul won",
+"side": "over",
+"line": 1,
+"player": "Fisnik Asllani",
 "team": "away",
-"stat": "shots",
+"stat": "fwon",
 "chance": 62,
 "confirmed": true,
 "star": false
@@ -720062,15 +720076,15 @@
 "star": false
 },
 {
-"key": "pl_fwon",
-"market": "Player fouls won",
-"label": "Player fouls won",
-"pick": "Fisnik Asllani (Hoffenheim): 1+ foul won",
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Adam Daghim (Hoffenheim): 1+ shot",
 "side": "over",
 "line": 1,
-"player": "Fisnik Asllani",
+"player": "Adam Daghim",
 "team": "away",
-"stat": "fwon",
+"stat": "shots",
 "chance": 61,
 "confirmed": true,
 "star": false
@@ -720104,24 +720118,10 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Adam Hlozek (Hoffenheim): 3+ shots",
-"side": "over",
-"line": 3,
-"player": "Adam Hlozek",
-"team": "away",
-"stat": "shots",
-"chance": 58,
-"confirmed": true,
-"star": false
-},
-{
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Total shots on target: Under 12.5 + Fisnik Asllani (Hoffenheim): 2+ shots + Adam Hlozek (Hoffenheim): 2+ shots + Match result: Hoffenheim or draw (77%)",
+"pick": "Total shots on target: Under 12.5 + Fisnik Asllani (Hoffenheim): 2+ shots + Match result: Hoffenheim or draw (78%) + Adam Hlozek (Hoffenheim): 2+ shots",
 "side": null,
 "line": null,
 "legs": [
@@ -720131,7 +720131,7 @@
 "pick": "Under 12.5",
 "side": "under",
 "line": 12.5,
-"chance": 79,
+"chance": 80,
 "player": null,
 "team": null,
 "stat": null,
@@ -720150,6 +720150,18 @@
 "value": null
 },
 {
+"key": "result",
+"label": "Match result",
+"pick": "Hoffenheim or draw (78%)",
+"side": "AD",
+"line": null,
+"chance": 78,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
+},
+{
 "key": "pl_shots",
 "label": "Player shots",
 "pick": "Adam Hlozek (Hoffenheim): 2+ shots",
@@ -720160,51 +720172,39 @@
 "team": "away",
 "stat": "shots",
 "value": null
-},
-{
-"key": "result",
-"label": "Match result",
-"pick": "Hoffenheim or draw (77%)",
-"side": "AD",
-"line": null,
-"chance": 77,
-"player": null,
-"team": null,
-"stat": null,
-"value": null
 }
 ],
-"chance": 44,
+"chance": 46,
 "star": false
 }
 ],
 "pre": {
 "goals_exp": [
-1.36,
-2.13
+1.3,
+2.1
 ],
 "markets": [
 {
 "key": "total_shots",
-"expected": 29.22,
+"expected": 29.05,
 "phi": 1.2,
 "estimate": false
 },
 {
 "key": "total_sot",
-"expected": 10.07,
+"expected": 9.91,
 "phi": 1.0,
 "estimate": false
 },
 {
 "key": "home_sot",
-"expected": 4.34,
+"expected": 4.21,
 "phi": 1.15,
 "estimate": false
 },
 {
 "key": "away_sot",
-"expected": 5.94,
+"expected": 5.86,
 "phi": 1.1,
 "estimate": false
 },
@@ -720222,13 +720222,13 @@
 },
 {
 "key": "total_cards",
-"expected": 4.55,
+"expected": 4.52,
 "phi": 0.95,
 "estimate": false
 },
 {
 "key": "home_fouls",
-"expected": 10.27,
+"expected": 10.28,
 "phi": 0.95,
 "estimate": false
 },
@@ -720240,19 +720240,19 @@
 },
 {
 "key": "home_gk",
-"expected": 9.55,
+"expected": 9.45,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "away_gk",
-"expected": 7.38,
+"expected": 7.23,
 "phi": 1.1,
 "estimate": true
 },
 {
 "key": "total_goals",
-"expected": 3.5,
+"expected": 3.4,
 "phi": 1.0,
 "estimate": false
 },
@@ -720312,7 +720312,7 @@
 },
 {
 "key": "free_kicks",
-"expected": 25.6,
+"expected": 25.61,
 "phi": 1.0,
 "estimate": false
 }
@@ -722225,7 +722225,7 @@
 "side": "under",
 "line": 3.5,
 "chance": 59,
-"min_odds": 1.7,
+"min_odds": 1.75,
 "value": true,
 "star": false
 },
@@ -722332,20 +722332,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Antonio Blanco (Alaves): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Antonio Blanco",
-"team": "home",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -722370,6 +722356,20 @@
 "team": "away",
 "stat": "shots",
 "chance": 62,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Antonio Blanco (Alaves): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Antonio Blanco",
+"team": "home",
+"stat": "shots",
+"chance": 61,
 "confirmed": false,
 "star": false
 },
@@ -724438,8 +724438,8 @@
 "pick": "Under 11.5",
 "side": "under",
 "line": 11.5,
-"chance": 65,
-"min_odds": 1.55,
+"chance": 64,
+"min_odds": 1.6,
 "value": true,
 "star": false,
 "best": "value"
@@ -725160,7 +725160,7 @@
 "pick": "Over 9.5",
 "side": "over",
 "line": 9.5,
-"chance": 62,
+"chance": 61,
 "min_odds": 1.65,
 "value": true,
 "star": false
@@ -725927,7 +725927,7 @@
 "pick": "Under 2.5",
 "side": "under",
 "line": 2.5,
-"chance": 69,
+"chance": 70,
 "min_odds": 1.45,
 "value": true,
 "star": false
@@ -728127,7 +728127,7 @@
 "pick": "Under 12.5",
 "side": "under",
 "line": 12.5,
-"chance": 59,
+"chance": 60,
 "min_odds": 1.7,
 "value": true,
 "star": false
@@ -729669,7 +729669,7 @@
 "player": "Todd Cantwell",
 "team": "home",
 "stat": "shots",
-"chance": 57,
+"chance": 56,
 "confirmed": false,
 "star": false
 },
@@ -730233,7 +730233,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 67,
+"chance": 66,
 "min_odds": 1.55,
 "value": true,
 "star": false
@@ -730382,20 +730382,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Rubin Colwill (Cardiff): 2+ shots",
-"side": "over",
-"line": 2,
-"player": "Rubin Colwill",
-"team": "home",
-"stat": "shots",
-"chance": 58,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -730405,6 +730391,20 @@
 "player": "Joel Bagan",
 "team": "home",
 "stat": "fouls",
+"chance": 57,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Rubin Colwill (Cardiff): 2+ shots",
+"side": "over",
+"line": 2,
+"player": "Rubin Colwill",
+"team": "home",
+"stat": "shots",
 "chance": 57,
 "confirmed": false,
 "star": false
@@ -730977,7 +730977,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 58,
+"chance": 59,
 "min_odds": 1.75,
 "value": true,
 "star": false
@@ -734613,6 +734613,18 @@
 "star": false
 },
 {
+"key": "away_cards",
+"market": "Higher price: Away bookings",
+"label": "Wrexham bookings",
+"pick": "Over 1.5",
+"side": "over",
+"line": 1.5,
+"chance": 58,
+"min_odds": 1.75,
+"value": true,
+"star": false
+},
+{
 "key": "away_offsides",
 "market": "Higher price: Away offsides",
 "label": "Wrexham offsides",
@@ -734690,20 +734702,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "George Thomason (Wrexham): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "George Thomason",
-"team": "away",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -734727,6 +734725,20 @@
 "player": "Ethan Galbraith",
 "team": "home",
 "stat": "fouls",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "George Thomason (Wrexham): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "George Thomason",
+"team": "away",
+"stat": "shots",
 "chance": 61,
 "confirmed": false,
 "star": false
@@ -735323,7 +735335,7 @@
 "pick": "Over 1.5",
 "side": "over",
 "line": 1.5,
-"chance": 58,
+"chance": 59,
 "min_odds": 1.75,
 "value": true,
 "star": false
@@ -735823,7 +735835,7 @@
 "pick": "Over 3.5",
 "side": "over",
 "line": 3.5,
-"chance": 81,
+"chance": 82,
 "normal": 63,
 "star": true,
 "estimate": false
@@ -737433,7 +737445,7 @@
 "pick": "Over 7.5",
 "side": "over",
 "line": 7.5,
-"chance": 64,
+"chance": 63,
 "min_odds": 1.6,
 "value": true,
 "star": false
@@ -737553,6 +737565,20 @@
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
+"pick": "Sander Berge (Fulham): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Sander Berge",
+"team": "home",
+"stat": "shots",
+"chance": 62,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
 "pick": "Alex Iwobi (Fulham): 1+ shot",
 "side": "over",
 "line": 1,
@@ -737616,20 +737642,6 @@
 "team": "home",
 "stat": "fwon",
 "chance": 57,
-"confirmed": false,
-"star": false
-},
-{
-"key": "pl_sot",
-"market": "Player shots on target",
-"label": "Player shots on target",
-"pick": "Rodrigo Muniz (Fulham): 1+ shot on target",
-"side": "over",
-"line": 1,
-"player": "Rodrigo Muniz",
-"team": "home",
-"stat": "sot",
-"chance": 55,
 "confirmed": false,
 "star": false
 },
@@ -738940,20 +738952,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Alex Scott (Bournemouth): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Alex Scott",
-"team": "away",
-"stat": "shots",
-"chance": 62,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fouls",
 "market": "Player fouls",
 "label": "Player fouls",
@@ -738963,6 +738961,20 @@
 "player": "António Silva",
 "team": "away",
 "stat": "fouls",
+"chance": 61,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_shots",
+"market": "Player shots",
+"label": "Player shots",
+"pick": "Alex Scott (Bournemouth): 1+ shot",
+"side": "over",
+"line": 1,
+"player": "Alex Scott",
+"team": "away",
+"stat": "shots",
 "chance": 61,
 "confirmed": false,
 "star": false
@@ -739539,7 +739551,7 @@
 "pick": "Under 11.5",
 "side": "under",
 "line": 11.5,
-"chance": 68,
+"chance": 69,
 "min_odds": 1.5,
 "value": true,
 "star": false
@@ -740961,18 +740973,6 @@
 "star": false
 },
 {
-"key": "total_sot",
-"market": "Higher price: Total shots on target",
-"label": "Total shots on target",
-"pick": "Under 10.5",
-"side": "under",
-"line": 10.5,
-"chance": 58,
-"min_odds": 1.75,
-"value": true,
-"star": false
-},
-{
 "key": "away_sot",
 "market": "Higher price: Away shots on target",
 "label": "Dundee United shots on target",
@@ -741735,7 +741735,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 69,
+"chance": 68,
 "min_odds": 1.5,
 "value": true,
 "star": false
@@ -743302,20 +743302,6 @@
 "star": false
 },
 {
-"key": "pl_shots",
-"market": "Player shots",
-"label": "Player shots",
-"pick": "Regan Slater (Hull): 1+ shot",
-"side": "over",
-"line": 1,
-"player": "Regan Slater",
-"team": "home",
-"stat": "shots",
-"chance": 58,
-"confirmed": false,
-"star": false
-},
-{
 "key": "pl_fwon",
 "market": "Player fouls won",
 "label": "Player fouls won",
@@ -743339,6 +743325,20 @@
 "player": "Jérémy Jacquet",
 "team": "away",
 "stat": "fouls",
+"chance": 58,
+"confirmed": false,
+"star": false
+},
+{
+"key": "pl_sot",
+"market": "Player shots on target",
+"label": "Player shots on target",
+"pick": "Alexander Isak (Liverpool): 1+ shot on target",
+"side": "over",
+"line": 1,
+"player": "Alexander Isak",
+"team": "away",
+"stat": "sot",
 "chance": 58,
 "confirmed": false,
 "star": false
@@ -743691,7 +743691,7 @@
 "pick": "Under 5.5",
 "side": "under",
 "line": 5.5,
-"chance": 80,
+"chance": 81,
 "normal": 64,
 "star": true,
 "estimate": false
@@ -744053,17 +744053,17 @@
 "key": "bet_builder",
 "market": "Bet builder",
 "label": "Bet builder",
-"pick": "Kilmarnock shots on target: Under 5.5 + Kilmarnock fouls: Over 10.5 + Rangers offsides: Under 1.5",
+"pick": "Total shots: Over 23.5 + Kilmarnock fouls: Over 10.5 + Rangers offsides: Under 1.5 + Rangers bookings: Under 2.5",
 "side": null,
 "line": null,
 "legs": [
 {
-"key": "home_sot",
-"label": "Kilmarnock shots on target",
-"pick": "Under 5.5",
-"side": "under",
-"line": 5.5,
-"chance": 80,
+"key": "total_shots",
+"label": "Total shots",
+"pick": "Over 23.5",
+"side": "over",
+"line": 23.5,
+"chance": 79,
 "player": null,
 "team": null,
 "stat": null,
@@ -744092,9 +744092,21 @@
 "team": null,
 "stat": null,
 "value": null
+},
+{
+"key": "away_cards",
+"label": "Rangers bookings",
+"pick": "Under 2.5",
+"side": "under",
+"line": 2.5,
+"chance": 72,
+"player": null,
+"team": null,
+"stat": null,
+"value": null
 }
 ],
-"chance": 47,
+"chance": 38,
 "star": false
 }
 ],
@@ -744597,7 +744609,7 @@
 "pick": "Over 7.5",
 "side": "over",
 "line": 7.5,
-"chance": 74,
+"chance": 73,
 "min_odds": 1.4,
 "value": true,
 "star": false
@@ -746937,13 +746949,13 @@
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
-"pick": "Cole Palmer (Chelsea): 2+ shots",
+"pick": "Morgan Rogers (Chelsea): 2+ shots",
 "side": "over",
 "line": 2,
-"player": "Cole Palmer",
+"player": "Morgan Rogers",
 "team": "away",
 "stat": "shots",
-"chance": 60,
+"chance": 59,
 "confirmed": false,
 "star": false
 },
@@ -746951,10 +746963,10 @@
 "key": "pl_shots",
 "market": "Player shots",
 "label": "Player shots",
-"pick": "Morgan Rogers (Chelsea): 2+ shots",
+"pick": "Cole Palmer (Chelsea): 2+ shots",
 "side": "over",
 "line": 2,
-"player": "Morgan Rogers",
+"player": "Cole Palmer",
 "team": "away",
 "stat": "shots",
 "chance": 59,
@@ -748875,7 +748887,7 @@
 "pick": "Under 10.5",
 "side": "under",
 "line": 10.5,
-"chance": 66,
+"chance": 65,
 "min_odds": 1.55,
 "value": true,
 "star": false
