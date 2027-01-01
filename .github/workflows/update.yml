@@ -40,6 +40,8 @@ jobs:
       contents: write   # to save the prediction log back to the project
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+        with:
+          ref: main   # always the latest commit, even if this run waited in the queue
       - name: Line-up check - any kick-off soon?
         id: gate
         env:
@@ -82,7 +84,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tips_log.json model_params.json cache/espn_matches.json team_stats_params.json value_params.json learn_params.json cache/referees_fd.json player_stats_params.json bet_builder_params.json cache/odds_api.json
-          git diff --cached --quiet || (git commit -m "Update tips log" && git pull --rebase && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Update tips log"
+            if ! (git pull --rebase && git push); then
+              echo "::warning::Save clashed with another save; skipping it this run (the next run redoes it). The page still uploads."
+              git rebase --abort 2>/dev/null || true
+            fi
+          fi
       - name: Prepare pages
         if: steps.gate.outputs.go == 'yes'
         run: |
